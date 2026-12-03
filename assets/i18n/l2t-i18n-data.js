@@ -1,5 +1,86 @@
 /* Link2Talent i18n data — NL is de brontaal. Sleutels = exacte Nederlandse tekst. */
 window.L2T_I18N_DATA = {
+"per maand, vanaf het Growth-pakket": {
+"en": "per month, from the Growth package"
+},
+"Campagne live in week 3": {
+"en": "Campaign live in week 3"
+},
+"Garantie op positieve reacties bij Scale en Pro": {
+"en": "Guaranteed positive replies on Scale and Pro"
+},
+"Campagne live in week 3, vanaf 1.295 per maand": {
+"en": "Campaign live in week 3, from 1,295 per month"
+},
+"Voorgestelde setters": {
+"en": "Proposed setters"
+},
+"Setter, B2B-dienstverlening": {
+"en": "Setter, B2B services"
+},
+"Ervaring met jouw doelgroep": {
+"en": "Experience with your audience"
+},
+"Setter, e-commerce": {
+"en": "Setter, e-commerce"
+},
+"Andere markt": {
+"en": "Different market"
+},
+"Nee": {
+"en": "No"
+},
+"Overeenkomst ter ondertekening": {
+"en": "Agreement to sign"
+},
+"Ondertekenen": {
+"en": "Sign"
+},
+"Setter inwerken": {
+"en": "Onboarding the setter"
+},
+"dag 9 van 14": {
+"en": "day 9 of 14"
+},
+"Platform, activiteit setter": {
+"en": "Platform, setter activity"
+},
+"1 nieuw": {
+"en": "1 new"
+},
+"Jouw setter": {
+"en": "Your setter"
+},
+"Afspraak gezet": {
+"en": "Meeting booked"
+},
+"Lead nagebeld, directeur wil graag een kennismaking.": {
+"en": "Followed up the lead, the director would like an intro call."
+},
+"In jouw agenda gezet": {
+"en": "Added to your calendar"
+},
+"Ma": {
+"en": "Mo"
+},
+"Di": {
+"en": "Tu"
+},
+"Wo": {
+"en": "We"
+},
+"Do": {
+"en": "Th"
+},
+"Vr": {
+"en": "Fr"
+},
+"Afspraak ingepland": {
+"en": "Meeting scheduled"
+},
+"Donderdag 11:00 · Teams": {
+"en": "Thursday 11:00 · Teams"
+},
 "\"Mijn behoefte uitgelegd en binnen een paar dagen was alles rond en konden we aan de slag. Fantastisch!\"": {
 "en": "\"I explained what I needed and within a few days everything was arranged and we could get started. Fantastic!\""
 },
