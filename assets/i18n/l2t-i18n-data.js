@@ -1,5 +1,101 @@
 /* Link2Talent i18n data — NL is de brontaal. Sleutels = exacte Nederlandse tekst. */
 window.L2T_I18N_DATA = {
+"\"Mijn behoefte uitgelegd en binnen een paar dagen was alles rond en konden we aan de slag. Fantastisch!\"": {
+"en": "\"I explained what I needed and within a few days everything was arranged and we could get started. Fantastic!\""
+},
+"Rafael · CrudenVision": {
+"en": "Rafael · CrudenVision"
+},
+"Jij loopt geen risico.": {
+"en": "You take no risk."
+},
+"Google Reviews, op basis van 16 reviews": {
+"en": "Google Reviews, based on 16 reviews"
+},
+"Hele fijne ervaring met Link2Talent. Mijn behoefte uitgelegd en binnen een paar dagen was alles rond en konden we aan de slag. Fantastisch!": {
+"en": "A really great experience with Link2Talent. I explained what I needed and within a few days everything was arranged and we could get started. Fantastic!"
+},
+"CrudenVision": {
+"en": "CrudenVision"
+},
+"Echt een top bedrijf! Komen alle afspraken na, reageren super snel en luisteren goed. Meerdere kandidaten via Link2Talent gevonden, 100% aanrader!": {
+"en": "A truly great company! They keep all their promises, respond super fast and listen well. Found several candidates through Link2Talent, 100% recommended!"
+},
+"Snel en goed geholpen aan een goede setter. Aanrader!": {
+"en": "Quickly and properly matched with a good setter. Recommended!"
+},
+"Google review": {
+"en": "Google review"
+},
+"Ik heb via Link2Talent mijn eerste opdracht gekregen en ben ontzettend tevreden over hoe alles is verlopen! De communicatie met Demi was super fijn: snel, duidelijk en altijd met een positieve insteek. Ze hebben goed geluisterd naar mijn wensen en een opdracht gevonden die echt bij mij past. Ik voel me enorm gewaardeerd en ondersteund. Zeker een aanrader voor iedereen die op zoek is naar een professionele en persoonlijke samenwerking!": {
+"en": "I got my first assignment through Link2Talent and I am extremely happy with how everything went! Communication with Demi was great: fast, clear and always positive. They listened carefully to my wishes and found an assignment that really suits me. I feel very appreciated and supported. Definitely recommended for anyone looking for a professional and personal collaboration!"
+},
+"Via Link2talent werk ik voor 2 opdrachtgevers. Demi denkt goed met je mee bij het zoeken naar opdrachtgevers. Vanaf het begin is de communicatie goed. Ik kan Link2talent zeker aanraden.": {
+"en": "Through Link2talent I work for 2 clients. Demi thinks along well when looking for clients. Communication has been good from the start. I can definitely recommend Link2talent."
+},
+"Ontzettend fijne samenwerking met Link2Lead! Het zijn betrokken mensen die goed met je meedenken, helder communiceren en ook nog resultaat leveren. Al in de eerste weken heb ik mijn eerste waardevolle contacten gelegd. Zeker een aanrader!!": {
+"en": "A really great collaboration with Link2Lead! Committed people who think along with you, communicate clearly and actually deliver results. Within the first weeks I had already made my first valuable contacts. Highly recommended!!"
+},
+"Duidelijke afspraken en ze worden nagekomen. Duidelijke verwachtingen. De leads zijn van goede kwaliteit en je hebt hier zelf zeggenschap over. Even pauzeren voor vakantie, drukke periode of andere prioriteiten is ook geen probleem. Kortom, zulke bedrijven in deze branche zonder “verborgen” kosten ben ik nog vaak tegengekomen.": {
+"en": "Clear agreements and they keep them. Clear expectations. The leads are of good quality and you have a say in them yourself. Pausing for a holiday, a busy period or other priorities is no problem either. In short, I have rarely come across companies like this in this industry without “hidden” costs."
+},
+"Het is erg prettig samenwerken met Demi en Roos. Duidelijke communicatie en eerlijke verwachtingen over de te behalen resultaten. Ze zijn daarnaast altijd goed te bereiken en denken graag mee over nieuwe ideeën. Kortom, fijne partij om mee samen te werken en zeker aan te raden.": {
+"en": "Working with Demi and Roos is a real pleasure. Clear communication and honest expectations about the results to be achieved. They are always easy to reach and happy to think along about new ideas. In short, a good outfit to work with and definitely recommended."
+},
+"Communicatie is snel, effectief en positief. Ze handelen zeer correct en uiterst transparant! Ze zitten kort op de bal en dat merk je. Toppers, ik kan ze van harte aanraden.": {
+"en": "Communication is fast, effective and positive. They act very correctly and are extremely transparent! They stay right on top of things and you notice it. Top people, I can recommend them wholeheartedly."
+},
+"Prettige samenwerking, goede resultaten 👍": {
+"en": "Pleasant collaboration, good results 👍"
+},
+"Erg fijn bedrijf om mee samen te werken: adequaat en met goede communicatie.": {
+"en": "A very pleasant company to work with: capable and with good communication."
+},
+"Hele fijne communicatie en denken echt met je mee. Top!!": {
+"en": "Really pleasant communication and they truly think along with you. Great!!"
+},
+"Gaf 5 sterren op Google.": {
+"en": "Gave 5 stars on Google."
+},
+"Toon alle vragen": {
+"en": "Show all questions"
+},
+"Anne-Roos": {
+"en": "Anne-Roos"
+},
+"Frederik Hendrikstraat 59H, 1052 HL Amsterdam": {
+"en": "Frederik Hendrikstraat 59H, 1052 HL Amsterdam, the Netherlands"
+},
+"KvK 42025671": {
+"en": "Chamber of Commerce 42025671"
+},
+"BTW NL869359460B01": {
+"en": "VAT NL869359460B01"
+},
+"actief, anders betaal je niets": {
+"en": "active, or you pay nothing"
+},
+"Setters actief in": {
+"en": "Setters active in"
+},
+"Binnen 14 dagen een actieve setter, anders": {
+"en": "An active setter within 14 days, or"
+},
+"betaal je niets": {
+"en": "you pay nothing"
+},
+"Staat je setter niet binnen 14 dagen na akkoord aan het werk? Dan betaal je niets totdat we dat wel leveren.": {
+"en": "Is your setter not at work within 14 days of agreement? Then you pay nothing until we deliver."
+},
+"Op elk model, vastgelegd in je overeenkomst.": {
+"en": "On every model, set out in your agreement."
+},
+"Mijn behoefte uitgelegd en binnen een paar dagen was alles rond en konden we aan de slag.": {
+"en": "I explained what I needed and within a few days everything was arranged and we could get started."
+},
+"Meerdere kandidaten via Link2Talent gevonden, 100% aanrader!": {
+"en": "Found several candidates through Link2Talent, 100% recommended!"
+},
 "Anne-Roos of Demi als vast aanspreekpunt": {
 "en": "Anne-Roos or Demi as your dedicated point of contact"
 },
