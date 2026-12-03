@@ -1,5 +1,8 @@
 /* Link2Talent i18n data — NL is de brontaal. Sleutels = exacte Nederlandse tekst. */
 window.L2T_I18N_DATA = {
+"16 Google-reviews": {
+"en": "16 Google reviews"
+},
 "per maand, vanaf het Growth-pakket": {
 "en": "per month, from the Growth package"
 },
