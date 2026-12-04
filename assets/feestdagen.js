@@ -111,8 +111,8 @@
     function maat() { W = innerWidth; H = innerHeight; c.width = W * dpr; c.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0); }
     maat(); addEventListener('resize', maat);
     // Rustig houden: weinig deeltjes, alleen in de bovenste strook van het scherm en ze vervagen voor ze bij de inhoud komen
-    var aantal = soort === 'sneeuw' ? (klein ? 8 : 16) : (klein ? 2 : 4);
-    var ZONE = 0.4; // deel van de schermhoogte waarin het valt
+    var aantal = soort === 'sneeuw' ? (klein ? 14 : 28) : (klein ? 4 : 7);
+    var ZONE = 0.5; // deel van de schermhoogte waarin het valt
     function nieuw(boven) {
       return { x: Math.random() * W, y: boven ? -10 : Math.random() * H * ZONE, r: soort === 'sneeuw' ? 0.8 + Math.random() * 1.4 : 3 + Math.random() * 1.5,
         v: soort === 'sneeuw' ? 0.2 + Math.random() * 0.35 : 0.35 + Math.random() * 0.35, w: Math.random() * 6.28, a: soort === 'sneeuw' ? 0.3 + Math.random() * 0.3 : 0.75 };
