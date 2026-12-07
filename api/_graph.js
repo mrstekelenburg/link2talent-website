@@ -154,6 +154,15 @@ function utcToAmsterdam(isoZonderZone) {
 /* Woorden in een hele-dag-item die betekenen dat Demi die dag niet beschikbaar is. */
 const DAG_DICHT = /\b(vrij|vrije|vakantie|verlof|vrijaf|dagje|uit eten|eten|etentje|lunch|diner|bruiloft|feest|verjaardag|jarig|ziek|weg|offline|niet beschikbaar|onbeschikbaar|geen werk|geen calls|geen meetings|blok|geblokt|bezet|afwezig|day off|holiday|vacation|ooo|out of office|vlucht|flight|reisdag|verhuizing|verhuizen)\b/i;
 
+/* Planningsblokken die Claude in de agenda zet (eten, taken, gym, Je dag lezen, wandelen)
+   zijn zacht: er mag een fitcheck overheen geboekt worden; Claude schuift het blok
+   daarna zelf op. Reisdagen en alles wat Demi zelf plant (zonder emoji) blijven blokkeren. */
+const ZACHT = ['\u{1F4EC}', '\u{1F9E0}', '\u{1F373}', '\u{1F957}', '\u{1F964}', '\u{1F37D}', '\u{1F347}', '\u{1F6B6}', '\u{1F3CB}'];
+function isZacht(ev) {
+  const s = String(ev.subject || '').trim();
+  return !ev.isAllDay && ZACHT.some(e => s.startsWith(e));
+}
+
 function blocksWholeDay(ev) {
   if (ev.showAs === 'oof') return true;
   return DAG_DICHT.test(String(ev.subject || ''));
@@ -201,6 +210,10 @@ async function getBusy(dateKey) {
 
     for (const ev of (data.value || [])) {
       if (ev.isCancelled) continue;
+      if (isZacht(ev)) {
+        module.exports.lastRaw.push({ onderwerp: ev.subject || '(geen onderwerp)', zacht: true, blokt: false });
+        continue;
+      }
 
       const rs = String((ev.start && ev.start.dateTime) || '');
       const re = String((ev.end && ev.end.dateTime) || '');
