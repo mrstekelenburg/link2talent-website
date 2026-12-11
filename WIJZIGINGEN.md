@@ -129,3 +129,10 @@
 - Hero in dezelfde opbouw als link2leads.nl: gecentreerde kop "Een remote setter die afspraken in je agenda zet", daaronder de matchkaart, een knop "Plan een gesprek", een korte regel en drie cijfers (Google 4,8, garantie binnen 14 dagen, per maand op- en afschalen). Tweede knop, kleine lettertjes en belknop uit de hero. De knop staat op elk scherm zonder scrollen in beeld.
 - Vier stappen als korte alinea's in plaats van opsommingen. Teksten ingekort bij cases, capaciteitsscan, modellen, "Wie doet wat", vergelijking (9 naar 6 regels), app-sectie (kaarten twee naast elkaar op mobiel) en het Link2Leads-blok. FAQ-kop heet nu "Veelgestelde vragen".
 - Engelse vertalingen van alle nieuwe teksten in `assets/i18n/l2t-i18n-data.js`, versie naar v=9.
+
+**11 december 2026: alleen nog uurtarief**
+- Performance- en seat-model weg. Het enige model is een uurtarief, vanaf €30 per uur all-in; commissie op deals kan er los bovenop. De setter doet alles wat met sales te maken heeft: koud bellen, mails en reacties opvolgen, bestaande contacten en niet-reageerders nabellen, afspraken inplannen.
+- Prijssectie: één kaart (Uurtarief, vanaf €30, per uur all-in). Menu "Modellen" heet nu "Prijs". FAQ, structured data, vergelijkingstabel, Amsterdam- en bureauspagina, kostenartikel, calculator (≈ €1.200/mnd bij 10 uur per week), llms.txt en llms-full.txt aangepast.
+- Artikel "Performance vs. seat-model" verwijderd, met redirect naar /kennis/appointment-setter-inhuren-kosten; links en sitemap bijgewerkt.
+- Cases met 37,50 per uur blijven staan: dat zijn de echte bedragen van die plaatsingen.
+- Engelse vertalingen bijgewerkt, l2t-i18n.js?v=21.

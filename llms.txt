@@ -11,7 +11,7 @@ Link2Talent levert remote salescapaciteit aan B2B-bedrijven die meer gesprekken 
 - Selectie, matching, contract en betaling uit handen; wisselen van setter kan altijd
 - Al 100+ setters geplaatst bij B2B-bedrijven
 - Setter actief binnen 14 dagen na akkoord, met garantie: anders betaalt de opdrachtgever niets totdat dat wel geleverd is
-- Drie samenwerkingsvormen: performance, uurtarief en seat-model
+- Eén samenwerkingsvorm: een uurtarief, vanaf 30 euro per uur all-in. Geen vast maandbedrag; commissie op deals kan er los bovenop
 - Maandelijks op- en afschalen, geen vast dienstverband en geen recruitmentfee
 - 4,8 gemiddeld op Google Reviews (Link2Group), op basis van 16 reviews
 
@@ -31,22 +31,20 @@ B2B-bedrijven met een bewezen aanbod die vastlopen op salescapaciteit: de direct
 
 | Model | Structuur | Toelichting |
 |---|---|---|
-| Uurtarief (meest gekozen) | Tarief van de setter plus 20 procent bemiddelingsfee | Voorbeeld: setter 30 per uur, opdrachtgever betaalt 37,50. Fulltime of parttime, per maand op- en afschalen |
-| Performance | Commissie per geboekte afspraak plus een kleine bemiddelingsfee | Alleen betalen bij resultaat, schaalbaar zonder vaste lasten |
-| Seat | 295 per maand per setter | Vaste maandelijkse vergoeding, alles via het platform, uit te breiden met closers |
+| Uurtarief (het enige model) | Vanaf 30 euro per uur all-in, inclusief de fee van Link2Talent | De setter doet alles wat met sales te maken heeft: koud bellen, mails en reacties opvolgen, bestaande contacten en niet-reageerders nabellen en afspraken inplannen. Fulltime of parttime, per maand op- en afschalen. Geen vast maandbedrag; commissie op deals kan er los bovenop |
 
 Geen recruitmentfee en geen opstartkosten. Contract, betaling, communicatie en rapportage lopen via app.link2talent.nl.
 
 ## Garantie
 
-Binnen 14 dagen na akkoord staat de setter aan het werk. Zo niet, dan betaalt de opdrachtgever niets totdat Link2Talent dat wel levert. Geldt op elk model. Wisselen van setter kan altijd: Link2Talent draagt dan een andere setter voor, zonder ontslagtraject of opzegtermijn van maanden. Op- en afschalen en stoppen kan per maand.
+Binnen 14 dagen na akkoord staat de setter aan het werk. Zo niet, dan betaalt de opdrachtgever niets totdat Link2Talent dat wel levert. Wisselen van setter kan altijd: Link2Talent draagt dan een andere setter voor, zonder ontslagtraject of opzegtermijn van maanden. Op- en afschalen en stoppen kan per maand.
 
 ## Vergelijking met een SDR in dienst en een callbureau (homepage, sectie #vergelijk)
 
 | Punt | Link2Talent | SDR in dienst | Callbureau |
 |---|---|---|---|
 | Opstarttijd | Binnen 14 dagen actief (garantie) | Zes weken tot enkele maanden, inclusief opzegtermijn kandidaat | Twee tot zes weken |
-| Vaste lasten | Geen; per uur, per afspraak of per seat, per maand op en af | Salaris, werkgeverslasten en werkplek lopen door | Minimumafname en vaak een opstartfee |
+| Vaste lasten | Geen; per gewerkt uur, per maand op en af | Salaris, werkgeverslasten en werkplek lopen door | Minimumafname en vaak een opstartfee |
 | Wisselen | Andere setter, zonder ontslagtraject | Proeftijd, ontslagprocedure of vaststellingsovereenkomst | Contract uitzitten of afkopen |
 | Wie stuurt aan | De opdrachtgever, als bij een eigen collega; Link2Talent regelt alles eromheen | De opdrachtgever, inclusief werkgeversrol | Het bureau, met een script |
 | Contract, betaling, rapportage | Via het platform op een plek | Zelf opzetten | Contract met het bureau, rapportage in hun format |
@@ -75,11 +73,11 @@ Een setter zonder instroom zit stil. Via zusterbedrijf Link2Leads (https://www.l
 
 **Kan ik wisselen van setter?** Ja. Wil je liever iemand anders, dan dragen wij een andere setter voor. Geen ontslagtraject en geen opzegtermijn van maanden. Zeg het en we schakelen.
 
-**Wat kost het?** Dat hangt af van het model. Uurtarief: je bepaalt het tarief van de setter en wij rekenen een bemiddelingsfee van 20 procent daarbovenop (setter 30 per uur wordt 37,50). Performance: commissie per afspraak plus een kleine fee. Seat: 295 per maand per setter. Geen recruitmentfee en geen opstartkosten. Reken het door op de omzetcalculator.
+**Wat kost het?** Een uurtarief, vanaf 30 euro per uur all-in. Daarvoor doet de setter alles wat met sales te maken heeft: koud bellen, mails en reacties opvolgen en afspraken in de agenda zetten. Geen vast maandbedrag, geen recruitmentfee en geen opstartkosten. Commissie op deals kan er los bovenop. Reken het door op de omzetcalculator.
 
 **Is een setter goedkoper dan een SDR in dienst?** Per uur is een SDR in dienst goedkoper zodra hij goed draait, en duurder op alles daaromheen: werving, inwerktijd, werkgeverslasten, aansturing en het risico dat de eerste hire het niet wordt. De eerlijke som staat in wat kost een interne SDR echt.
 
-**Kan ik op- en afschalen of stoppen?** Ja, per maand. Extra setter erbij, van parttime naar fulltime, of wisselen van model regel je via het platform. Stoppen kan per maand, zonder verborgen voorwaarden.
+**Kan ik op- en afschalen of stoppen?** Ja, per maand. Extra setter erbij of van parttime naar fulltime regel je via het platform. Stoppen kan per maand, zonder verborgen voorwaarden.
 
 **Leveren jullie ook closers?** Ja. Een closer voert de verkoopgesprekken die de setter inplant. Los of samen met een setter, via hetzelfde platform. Wie wat doet staat in setter vs. closer.
 
@@ -89,13 +87,13 @@ Een setter zonder instroom zit stil. Via zusterbedrijf Link2Leads (https://www.l
 
 - Marketingbureau (uurtarief): setter werkt 10 uur per week en zet gemiddeld 10 afspraken per week, dus een afspraak per gewerkt uur. De eigenaar sluit 30 procent; dat is drie nieuwe klanten per week. Tegen 37,50 per uur kost een afspraak 37,50 en een nieuwe klant 125 euro aan setterkosten. https://www.link2talent.nl/cases/marketingbureau
 - Belkantoor (uurtarief): tien setters geplaatst bij een cold calling agency. Op toegankelijke campagnes gemiddeld een afspraak per uur, op moeilijkere campagnes een per twee uur. Het uurtarief is dezelfde dag terugverdiend omdat het kantoor per afspraak factureert. https://www.link2talent.nl/cases/belkantoor
-- Eigen setter op doorlopende commissie (performance): bij zusterbedrijf Link2Leads krijgt een setter 10 procent van het maandbedrag van elke klant die hij als afspraak aanbrengt, elke maand zolang die klant blijft, uitbetaald zodra de klant betaalt. Geen vaste kosten voor de opdrachtgever. https://www.link2talent.nl/cases/setter-op-commissie
+- Eigen setter op doorlopende commissie: bij zusterbedrijf Link2Leads krijgt een setter 10 procent van het maandbedrag van elke klant die hij als afspraak aanbrengt, elke maand zolang die klant blijft, uitbetaald zodra de klant betaalt. Geen vaste kosten voor de opdrachtgever. https://www.link2talent.nl/cases/setter-op-commissie
 
 Benchmark uit deze plaatsingen: een afspraak per gewerkt uur als het aanbod helder is en de instroom er is; een afspraak per twee uur bij een smalle doelgroep of een aanbod dat uitleg vraagt.
 
 ## Capaciteitsscan (gratis)
 
-Op https://www.link2talent.nl/#capaciteitsscan vraagt een bedrijf met alleen een e-mailadres en een korte beschrijving van aanbod, doelgroep en instroom een gratis capaciteitsscan aan: hoeveel afspraken per week realistisch is, hoeveel uur daarbij past, welk model aansluit en wat een afspraak en een nieuwe klant kost. Binnen een werkdag per mail, zonder gesprek vooraf. Contactformulier en telefoonnummer op https://www.link2talent.nl/#contact.
+Op https://www.link2talent.nl/#capaciteitsscan vraagt een bedrijf met alleen een e-mailadres en een korte beschrijving van aanbod, doelgroep en instroom een gratis capaciteitsscan aan: hoeveel afspraken per week realistisch is, hoeveel uur daarbij past, en wat een afspraak en een nieuwe klant kost. Binnen een werkdag per mail, zonder gesprek vooraf. Contactformulier en telefoonnummer op https://www.link2talent.nl/#contact.
 
 ## Belangrijkste pagina's
 
@@ -109,9 +107,8 @@ Op https://www.link2talent.nl/#capaciteitsscan vraagt een bedrijf met alleen een
 - [Wat kost een interne SDR echt?](https://www.link2talent.nl/kennis/interne-sdr-kosten): rekenschema met alle posten, inclusief aansturing en inwerktijd
 - [Setter vs. closer: wie doet wat?](https://www.link2talent.nl/kennis/setter-vs-closer): rolverdeling, sturing en waar de overdracht misgaat
 - [Salescapaciteit uitbesteden](https://www.link2talent.nl/kennis/salescapaciteit-uitbesteden): vier lagen commercieel werk en wat je zelf houdt
-- [Performance vs. seat-model](https://www.link2talent.nl/kennis/performance-vs-seat-model): welk prijsmodel past bij de meetbaarheid van je resultaat
 - [Hoeveel afspraken zet een setter per week?](https://www.link2talent.nl/kennis/afspraken-per-week-setter): benchmark uit eigen plaatsingen en hoe je die omrekent
-- [Wat kost een appointment setter inhuren?](https://www.link2talent.nl/kennis/appointment-setter-inhuren-kosten): de drie modellen met rekenvoorbeelden per afspraak en per nieuwe klant
+- [Wat kost een appointment setter inhuren?](https://www.link2talent.nl/kennis/appointment-setter-inhuren-kosten): het uurtarief met rekenvoorbeelden per afspraak en per nieuwe klant
 - [Remote setter aansturen: de eerste 30 dagen](https://www.link2talent.nl/kennis/remote-setter-aansturen): inwerken, dagelijkse feedback, definitie van een afspraak, weekritme
 - [Appointment setting uitbesteden: bureau, freelancer of platform](https://www.link2talent.nl/kennis/appointment-setting-uitbesteden): vier routes vergeleken
 - [Appointment setting bureaus in Nederland vergeleken](https://www.link2talent.nl/appointment-setting-bureaus-nederland): vijf soorten aanbieders op zes punten, plus de vragen die je elke aanbieder stelt

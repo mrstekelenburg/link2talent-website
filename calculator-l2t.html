@@ -627,7 +627,7 @@ footer {
 <nav aria-label="Hoofdmenu" class="l2n">
 <div class="l2n-inner">
 <a aria-label="Link2Talent, naar de homepage" class="l2n-logo" href="/"><span class="l2b">Link<i>2</i>Talent</span></a>
-<ul class="l2n-links"><li><a href="/#zowerkthet">Zo werkt het</a></li><li><a href="/cases">Resultaten</a></li><li><a href="/#modellen">Modellen</a></li><li><a href="/#vergelijk">Vergelijk</a></li><li><a href="/kennis">Kennis</a></li><li><a href="/#reviews">Reviews</a></li><li><a href="/#contact">Contact</a></li></ul>
+<ul class="l2n-links"><li><a href="/#zowerkthet">Zo werkt het</a></li><li><a href="/cases">Resultaten</a></li><li><a href="/#modellen">Prijs</a></li><li><a href="/#vergelijk">Vergelijk</a></li><li><a href="/kennis">Kennis</a></li><li><a href="/#reviews">Reviews</a></li><li><a href="/#contact">Contact</a></li></ul>
 <a class="l2n-cta" href="/#plan">Gratis matchgesprek</a>
 <button aria-controls="l2nMenu" aria-expanded="false" aria-label="Menu openen" class="l2n-burger" id="l2nBurger" type="button"><span></span><span></span><span></span></button>
 </div>
@@ -796,9 +796,9 @@ footer {
       <div class="cost-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5B8FF5" stroke-width="2" stroke-linecap="round"><path d="M17.5 6.5A7 7 0 0 0 6.8 9M17.5 17.5A7 7 0 0 1 6.8 15M4 11h9M4 14h8"/></svg></div>
       <div class="cost-text">
         <div class="cost-title">Wat kost een setter via Link<span class="dot">2</span>Talent?</div>
-        <div class="cost-desc">€37,50/uur · 10 uur per week · ~4 weken per maand</div>
+        <div class="cost-desc">vanaf €30/uur all-in · 10 uur per week · ~4 weken per maand</div>
       </div>
-      <span class="cost-price">≈ €1.500/mnd</span>
+      <span class="cost-price">≈ €1.200/mnd</span>
     </div>
   </div>
 
@@ -822,7 +822,7 @@ footer {
       </div>
       <div class="bitem b-white">
         <span class="bnum white" id="bROI">0×</span>
-        <span class="blabel">ROI op setterkosten (€1.500/mnd)</span>
+        <span class="blabel">ROI op setterkosten (€1.200/mnd)</span>
       </div>
     </div>
 
@@ -896,7 +896,7 @@ footer {
 <li><a href="/#zowerkthet">Zo werkt het</a></li>
 <li><a href="/cases">Cases en resultaten</a></li>
 <li><a href="/#reviews">Reviews van klanten</a></li>
-<li><a href="/#modellen">Modellen en prijzen</a></li>
+<li><a href="/#modellen">Prijs</a></li>
 <li><a href="/#vergelijk">Vergelijking</a></li>
 <li><a href="/#capaciteitsscan">Gratis capaciteitsscan</a></li>
 <li><a href="/calculator-l2t">Omzetcalculator</a></li>
@@ -970,7 +970,7 @@ function calc() {
   const dealsMid  = (convsMid * close);
   const revMid    = dealsMid * deal;
 
-  const setterCost = 1500;
+  const setterCost = 1200;
   const roiLow     = setterCost > 0 ? (revLow  / setterCost).toFixed(1) : '∞';
   const roiHigh    = setterCost > 0 ? (revHigh / setterCost).toFixed(1) : '∞';
   const roiMid     = setterCost > 0 ? (revMid  / setterCost).toFixed(1) : '∞';
@@ -991,9 +991,9 @@ function calc() {
   if (revLow <= 0) {
     desc = 'Vul een dealwaarde in om je potentieel te berekenen.';
   } else if (revMid < 5000) {
-    desc = `Een setter kost je circa €1.500 per maand en levert gemiddeld 5–10 gesprekken op. Met jouw closing rate en dealwaarde is dat ${fmt(revLow)}–${fmt(revHigh)} extra per maand.`;
+    desc = `Een setter kost je circa €1.200 per maand en levert gemiddeld 5–10 gesprekken op. Met jouw closing rate en dealwaarde is dat ${fmt(revLow)}–${fmt(revHigh)} extra per maand.`;
   } else {
-    desc = `Met een setter via Link2Talent genereer je gemiddeld ${fmt(revLow)}–${fmt(revHigh)} extra omzet per maand, bij een investering van €1.500. ROI: ${roiLow}×–${roiHigh}×.`;
+    desc = `Met een setter via Link2Talent genereer je gemiddeld ${fmt(revLow)}–${fmt(revHigh)} extra omzet per maand, bij een investering van €1.200. ROI: ${roiLow}×–${roiHigh}×.`;
   }
   document.getElementById('resultDesc').textContent = desc;
 
@@ -1010,7 +1010,7 @@ calc();
 </script>
 
 <script src="/assets/tracking.js?v=5" defer></script>
-<script src="/assets/i18n/l2t-i18n.js?v=17"></script><!-- Vaste WhatsApp-knop rechtsonder, op elke pagina. Pure HTML en CSS, geen script. -->
+<script src="/assets/i18n/l2t-i18n.js?v=21"></script><!-- Vaste WhatsApp-knop rechtsonder, op elke pagina. Pure HTML en CSS, geen script. -->
 <style>
 #l2l-fab{position:fixed !important;right:20px !important;bottom:20px !important;z-index:400;
   width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;
