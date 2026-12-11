@@ -12,9 +12,6 @@ window.L2T_I18N_DATA = {
 "Garantie op positieve reacties bij Scale en Pro": {
 "en": "Guaranteed positive replies on Scale and Pro"
 },
-"Campagne live in week 3, vanaf 1.295 per maand": {
-"en": "Campaign live in week 3, from 1,295 per month"
-},
 "Voorgestelde setters": {
 "en": "Proposed setters"
 },
@@ -171,9 +168,6 @@ window.L2T_I18N_DATA = {
 "Staat je setter niet binnen 14 dagen na akkoord aan het werk? Dan betaal je niets totdat we dat wel leveren.": {
 "en": "Is your setter not at work within 14 days of agreement? Then you pay nothing until we deliver."
 },
-"Op elk model, vastgelegd in je overeenkomst.": {
-"en": "On every model, set out in your agreement."
-},
 "Mijn behoefte uitgelegd en binnen een paar dagen was alles rond en konden we aan de slag.": {
 "en": "I explained what I needed and within a few days everything was arranged and we could get started."
 },
@@ -309,9 +303,6 @@ window.L2T_I18N_DATA = {
 "Binnen 14 dagen actief": {
 "en": "Active within 14 days"
 },
-"Performance, uurtarief of seat model": {
-"en": "Performance, hourly or seat model"
-},
 "Flexibel op- en afschalen": {
 "en": "Scale up and down freely"
 },
@@ -444,9 +435,6 @@ window.L2T_I18N_DATA = {
 "Opschalen of aanpassen": {
 "en": "Scale up or change course"
 },
-"Extra setter nodig? Of wil je overstappen van performance naar uurtarief? Dat regel je via het platform.": {
-"en": "Need another setter, or want to switch from performance to hourly? You arrange that in the platform."
-},
 "Alles in": {
 "en": "Everything in"
 },
@@ -467,9 +455,6 @@ window.L2T_I18N_DATA = {
 },
 "Facturering": {
 "en": "Invoicing"
-},
-"Automatische facturering op basis van uren of performance. Geen handmatig bijhouden of discussie achteraf.": {
-"en": "Automatic invoicing based on hours or performance. No manual tracking and no discussion after the fact."
 },
 "Communicatie": {
 "en": "Messages"
@@ -546,17 +531,11 @@ window.L2T_I18N_DATA = {
 "Match bevestigen, contract tekenen en start →": {
 "en": "Confirm the match, sign the contract and start →"
 },
-"Kies het model dat": {
-"en": "Choose the model that"
-},
 "bij jou past": {
 "en": "fits you"
 },
 "Alle modellen werken hetzelfde: jij stuurt de setter aan, wij leveren de capaciteit en regelen het contract.": {
 "en": "Every model works the same way: you direct the setter, we supply the capacity and handle the contract."
-},
-"Performance model": {
-"en": "Performance model"
 },
 "Commissie per afspraak": {
 "en": "Commission per meeting"
@@ -564,17 +543,11 @@ window.L2T_I18N_DATA = {
 "Op maat": {
 "en": "Tailored"
 },
-"Setter ontvangt commissie per afspraak, wij rekenen een kleine bemiddelingsfee": {
-"en": "The setter earns commission per meeting and we charge a small placement fee"
-},
 "Setter ontvangt commissie per geboekte afspraak": {
 "en": "The setter earns commission per booked meeting"
 },
 "Jij betaalt alleen bij resultaat": {
 "en": "You only pay on results"
-},
-"Wij rekenen een kleine bemiddelingsfee per afspraak": {
-"en": "We charge a small placement fee per meeting"
 },
 "Schaalbaar zonder vaste lasten": {
 "en": "Scalable without fixed costs"
@@ -591,17 +564,11 @@ window.L2T_I18N_DATA = {
 "Per gewerkt uur": {
 "en": "Per hour worked"
 },
-"Kleine bemiddelingsfee bovenop het setter-tarief": {
-"en": "A small placement fee on top of the setter's rate"
-},
 "Meest gekozen model voor B2B bedrijven": {
 "en": "The model most B2B companies pick"
 },
 "Jij bepaalt het uurtarief van de setter": {
 "en": "You set the setter's hourly rate"
-},
-"Wij rekenen een kleine bemiddelingsfee": {
-"en": "We charge a small placement fee"
 },
 "Voorbeeld: setter verdient €30/uur, jij betaalt €37,50": {
 "en": "Example: the setter earns €30 an hour, you pay €37.50"
@@ -615,14 +582,8 @@ window.L2T_I18N_DATA = {
 "Neem contact op": {
 "en": "Get in touch"
 },
-"Seat model": {
-"en": "Seat model"
-},
 "Vaste maandprijs": {
 "en": "Fixed monthly price"
-},
-"per maand per seat, direct inzetbaar": {
-"en": "per month per seat, ready to start"
 },
 "Vaste maandelijkse vergoeding per setter": {
 "en": "A fixed monthly fee per setter"
@@ -795,12 +756,6 @@ window.L2T_I18N_DATA = {
 "een setter erop zetten?": {
 "en": "put a setter on it?"
 },
-"Plan een gesprek en we laten je zien hoe snel je live kunt gaan. Geen verplichtingen, gewoon een eerlijk gesprek over wat bij jou past.": {
-"en": "Book a call and we will show you how quickly you can go live. No obligations, just an honest conversation about what fits you."
-},
-"Plan je gratis matchgesprek en we laten je zien hoe snel je live kunt gaan. Geen verplichtingen, gewoon een eerlijk gesprek over wat bij jou past.": {
-"en": "Book your free match call and we will show you how quickly you can go live. No obligations, just an honest conversation about what fits you."
-},
 "Gratis account zonder verplichtingen": {
 "en": "A free account, no strings attached"
 },
@@ -864,9 +819,6 @@ window.L2T_I18N_DATA = {
 "Remote setters en closers voor B2B | Link2Talent": {
 "en": "Remote setters and closers for B2B | Link2Talent"
 },
-"Link2Talent koppelt B2B bedrijven aan bewezen remote setters. Binnen 14 dagen actief. Performance, uurtarief of seat model. Flexibel op- en afschalen. Geen recruitment.": {
-"en": "Link2Talent connects B2B companies to proven remote setters. Active within 14 days. Performance, hourly or seat model. Scale up and down freely. No recruitment."
-},
 "Werkwijze": {
 "en": "How it works"
 },
@@ -926,9 +878,6 @@ window.L2T_I18N_DATA = {
 },
 "Een setter creëert en kwalificeert commerciële gesprekken. Een closer richt zich op het voeren van het verkoopgesprek en het begeleiden naar een besluit.": {
 "en": "A setter creates and qualifies commercial conversations. A closer runs the sales conversation and guides it to a decision."
-},
-"Performance vs. seat-model": {
-"en": "Performance vs. seat model"
 },
 "De juiste prijsstructuur volgt uit de meetbaarheid van het resultaat en de mate waarin een van de partijen invloed heeft op dat resultaat.": {
 "en": "The right pricing structure follows from how measurable the result is and how much influence any one party has on it."
@@ -1019,9 +968,6 @@ window.L2T_I18N_DATA = {
 },
 "Piek in het seizoen, daarna weer rustig": {
 "en": "A seasonal peak, then quiet again"
-},
-"Een vaste hire past niet bij een vraag die per kwartaal verschilt. Op- en afschalen zonder ontslagtraject is precies waar het seat- en performancemodel voor bedoeld zijn.": {
-"en": "A permanent hire does not fit demand that changes every quarter. Scaling up and down without a termination process is exactly what the seat and performance models are for."
 },
 "Onze case-standaard": {
 "en": "Our standard for cases"
@@ -1419,9 +1365,6 @@ window.L2T_I18N_DATA = {
 "Dat kan fulltime of parttime. Welk model daarbij past staat in": {
 "en": "That can be full time or part time. Which model fits is set out in"
 },
-"performance vs. seat-model": {
-"en": "performance vs. seat model"
-},
 "Setter vs. closer": {
 "en": "Setter vs. closer"
 },
@@ -1677,17 +1620,8 @@ window.L2T_I18N_DATA = {
 "Een setter maakt en kwalificeert afspraken, een closer voert het verkoopgesprek. Wat elke rol doet, waarop je stuurt, en wanneer een persoon beide kan doen.": {
 "en": "A setter books and qualifies meetings, a closer runs the sales conversation. What each role does, what you steer on, and when one person can do both."
 },
-"Performance": {
-"en": "Performance"
-},
-"vs. seat-model": {
-"en": "vs. seat model"
-},
 "Welk model past hangt af van een vraag: hoeveel invloed heeft de setter op het resultaat waarop je hem afrekent? Hoe kleiner die invloed, hoe minder logisch betalen per resultaat is.": {
 "en": "Which model fits comes down to one question: how much influence does the setter have on the result you are paying them for? The smaller that influence, the less sense paying per result makes."
-},
-"Kort antwoord: betaal per resultaat als de setter dat resultaat grotendeels zelf in de hand heeft en je het zuiver kunt meten. Kan hij dat niet, of is de meting discutabel, dan is per uur of per seat eerlijker voor beide kanten.": {
-"en": "Short answer: pay per result when the setter largely controls that result and you can measure it cleanly. If they cannot, or the measurement is arguable, then per hour or per seat is fairer for both sides."
 },
 "De vraag die het model bepaalt": {
 "en": "The question that decides the model"
@@ -1698,9 +1632,6 @@ window.L2T_I18N_DATA = {
 "Hoe verder de uitkomst van het werk af staat, hoe meer de vergoeding een gok wordt in plaats van een prijs. Dat is niet alleen oneerlijk voor de setter, het is ook slecht voor jou: iemand die op een uitkomst wordt afgerekend die hij niet kan sturen, gaat sturen op wat hij wel kan beïnvloeden, en dat is het aantal boekingen, niet de kwaliteit ervan.": {
 "en": "The further the outcome sits from the work, the more the fee becomes a gamble instead of a price. That is unfair to the setter and bad for you: someone judged on an outcome they cannot steer will steer on what they can influence, which is the number of bookings, not their quality."
 },
-"De drie modellen naast elkaar": {
-"en": "The three models side by side"
-},
 "Uurtarief": {
 "en": "Hourly"
 },
@@ -1709,15 +1640,6 @@ window.L2T_I18N_DATA = {
 },
 "Je betaalt": {
 "en": "You pay"
-},
-"Commissie per afspraak, plus een kleine bemiddelingsfee": {
-"en": "Commission per meeting, plus a small placement fee"
-},
-"Het uurtarief van de setter plus een bemiddelingsfee": {
-"en": "The setter's hourly rate plus a placement fee"
-},
-"Een vast bedrag per maand per seat": {
-"en": "A fixed amount per month per seat"
 },
 "Risico ligt bij": {
 "en": "Risk sits with"
@@ -1776,12 +1698,6 @@ window.L2T_I18N_DATA = {
 ". Het uurtariefmodel wordt het vaakst gekozen, omdat het de kosten voorspelbaar houdt zonder dat je vastzit aan een vast bedrag in een maand waarin je minder nodig hebt.": {
 "en": ". The hourly model is chosen most often, because it keeps costs predictable without locking you into a fixed amount in a month when you need less."
 },
-"Wanneer performance werkt": {
-"en": "When performance works"
-},
-"Performance werkt als aan drie voorwaarden is voldaan. Je aanbod verkoopt al aantoonbaar, want anders loopt de setter tegen een muur die niet aan hem ligt. Je doelgroep is groot genoeg om volume te maken, want commissie per afspraak betekent dat de setter voldoende kansen nodig heeft. En je kunt objectief vaststellen wanneer een afspraak telt.": {
-"en": "Performance works when three conditions are met. Your offer demonstrably sells, otherwise the setter runs into a wall that is not of their making. Your audience is large enough to create volume, because commission per meeting means the setter needs enough chances. And you can establish objectively when a meeting counts."
-},
 "Dat laatste is waar het meestal op stukloopt. Zonder een vooraf vastgelegde definitie krijg je discussies over elke afspraak die niet doorging. Leg vast: wie de gesprekspartner moet zijn, welk onderwerp op tafel moet liggen, en wat er gebeurt als iemand niet komt opdagen. Een no-show telt bijvoorbeeld wel als hij een keer wordt verzet en niet als hij daarna nog steeds niet komt.": {
 "en": "That last point is usually where it breaks down. Without a definition agreed in advance you get an argument about every meeting that fell through. Write down who the contact has to be, which subject has to be on the table, and what happens when someone does not show up. A no-show might still count if it is rescheduled once, and not if they still do not turn up after that."
 },
@@ -1794,20 +1710,8 @@ window.L2T_I18N_DATA = {
 "De valkuil is dat je op uren gaat sturen in plaats van op output. Spreek daarom bij de start af welke getallen je wekelijks bekijkt: benaderde bedrijven, ontstane gesprekken, geboekte afspraken en opkomst. Dan is het uurtarief een betaalvorm en geen meeteenheid.": {
 "en": "The trap is steering on hours instead of output. So agree at the start which numbers you look at every week: companies approached, conversations created, meetings booked and attendance. Then the hourly rate is a payment method and not a unit of measure."
 },
-"Wanneer een seat werkt": {
-"en": "When a seat works"
-},
-"Een seat is een vaste maandprijs voor een setter die direct inzetbaar is. Dat past als je volume voorspelbaar is en je liever een vast bedrag in je begroting hebt dan een variabele post. Het is ook het simpelste model om mee op te schalen: een tweede seat erbij en je hebt twee setters, met dezelfde afspraken.": {
-"en": "A seat is a fixed monthly price for a setter who is ready to work. That fits when your volume is predictable and you would rather have a fixed line in your budget than a variable one. It is also the simplest model to scale with: add a second seat and you have two setters, on the same terms."
-},
-"Het nadeel is dat het doorloopt in een maand waarin je minder nodig hebt. Dat is precies het spiegelbeeld van performance: meer zekerheid over de kosten, minder flexibiliteit.": {
-"en": "The downside is that it keeps running in a month when you need less. That is the exact mirror image of performance: more certainty about costs, less flexibility."
-},
 "Hoe je kiest": {
 "en": "How to choose"
-},
-"Kun je in een zin vastleggen wanneer een afspraak telt? Zo niet, dan valt performance af": {
-"en": "Can you define in one sentence when a meeting counts? If not, performance is out"
 },
 "Is je doelgroep groot genoeg voor volume, of is hij smal en high-ticket?": {
 "en": "Is your audience big enough for volume, or is it narrow and high-ticket?"
@@ -1821,9 +1725,6 @@ window.L2T_I18N_DATA = {
 "Heb je iemand die wekelijks op de output kan sturen?": {
 "en": "Do you have someone who can steer on output every week?"
 },
-"Twijfel je, dan is het uurtarief bijna altijd de veiligste start. Je kunt na drie maanden nog steeds naar performance of naar een seat, en dan doe je dat met cijfers erbij.": {
-"en": "If you are unsure, the hourly rate is almost always the safest start. After three months you can still move to performance or to a seat, and then you do it with numbers in hand."
-},
 "Kan ik van model wisselen?": {
 "en": "Can I switch models?"
 },
@@ -1833,9 +1734,6 @@ window.L2T_I18N_DATA = {
 "Wat als een afspraak niet doorgaat?": {
 "en": "What if a meeting falls through?"
 },
-"Dat leggen we vooraf vast, en dat is bij performance het belangrijkste onderdeel van de afspraak. Meestal geldt: een keer verzetten telt nog mee, daarna niet.": {
-"en": "We put that in writing in advance, and on performance it is the most important part of the agreement. Usually: rescheduled once still counts, after that it does not."
-},
 "Zit er een minimale looptijd op?": {
 "en": "Is there a minimum term?"
 },
@@ -1844,12 +1742,6 @@ window.L2T_I18N_DATA = {
 },
 "Wanneer prospecting, opvolging of kwalificatie de bottleneck is": {
 "en": "When prospecting, follow-up or qualification is the bottleneck"
-},
-"Performance vs. seat-model | Link2Talent": {
-"en": "Performance vs. seat model | Link2Talent"
-},
-"Performance, uurtarief of seat: welk model past bij de meetbaarheid van je resultaat en bij hoeveel invloed de setter er zelf op heeft. Met de drie modellen naast elkaar.": {
-"en": "Performance, hourly or seat: which model fits how measurable your result is and how much influence the setter has on it. With the three models side by side."
 },
 "Wat kost een": {
 "en": "What does an"
@@ -2403,9 +2295,6 @@ window.L2T_I18N_DATA = {
 "14 dagen": {
 "en": "14 days"
 },
-"Op elk model": {
-"en": "On every model"
-},
 "Binnen 14 dagen": {
 "en": "Within 14 days"
 },
@@ -2535,9 +2424,6 @@ window.L2T_I18N_DATA = {
 "Van akkoord tot de eerste belweek.": {
 "en": "From signing to the first calling week."
 },
-"Binnen 14 dagen actief. Dat is onze garantie, op elk model.": {
-"en": "Active within 14 days. That is our guarantee, on every model."
-},
 "Zes weken tot maanden": {
 "en": "Six weeks to months"
 },
@@ -2555,9 +2441,6 @@ window.L2T_I18N_DATA = {
 },
 "Geen, per maand op en af": {
 "en": "None, up and down per month"
-},
-"Geen. Je betaalt per uur, per afspraak of per seat, en schaalt per maand op en af.": {
-"en": "None. You pay per hour, per meeting or per seat, and scale up and down per month."
 },
 "Salaris loopt altijd door": {
 "en": "Salary always keeps running"
@@ -2832,9 +2715,6 @@ window.L2T_I18N_DATA = {
 "Wat kost het?": {
 "en": "What does it cost?"
 },
-"Dat hangt af van het model. Uurtarief: je bepaalt het tarief van de setter en wij rekenen een bemiddelingsfee van 20 procent daarbovenop (setter 30 per uur wordt 37,50). Performance: commissie per afspraak plus een kleine fee. Seat: 295 per maand per setter. Geen recruitmentfee en geen opstartkosten. Reken het door op de": {
-"en": "It depends on the model. Hourly rate: you set the setter's rate and we add a 20 percent placement fee on top (setter at 30 per hour becomes 37.50). Performance: commission per meeting plus a small fee. Seat: 295 per month per setter. No recruitment fee and no setup costs. Work it out on the"
-},
 "Is een setter goedkoper dan een SDR in dienst?": {
 "en": "Is a setter cheaper than an in-house SDR?"
 },
@@ -2843,9 +2723,6 @@ window.L2T_I18N_DATA = {
 },
 "Kan ik op- en afschalen of stoppen?": {
 "en": "Can I scale up, scale down or stop?"
-},
-"Ja, per maand. Extra setter erbij, van parttime naar fulltime, of wisselen van model regel je via het platform. Stoppen kan per maand, zonder verborgen voorwaarden.": {
-"en": "Yes, per month. Adding a setter, going from part-time to full-time, or switching models is arranged through the platform. You can stop per month, with no hidden terms."
 },
 "Leveren jullie ook closers?": {
 "en": "Do you also provide closers?"
@@ -2916,9 +2793,6 @@ window.L2T_I18N_DATA = {
 "Wat Link2Talent doet": {
 "en": "What Link2Talent does"
 },
-"Remote setters en closers, binnen 14 dagen actief, drie modellen en de vergelijking met zelf aannemen.": {
-"en": "Remote setters and closers, active within 14 days, three models and the comparison with hiring yourself."
-},
 "Naar de homepage →": {
 "en": "To the homepage →"
 },
@@ -2970,9 +2844,6 @@ window.L2T_I18N_DATA = {
 "Waarom Amsterdamse bedrijven een remote setter kiezen": {
 "en": "Why Amsterdam companies choose a remote setter"
 },
-"Kantoorruimte in Amsterdam is duur en een SDR in dienst kost naast salaris ook een bureau, een laptop en iemand die hem dagelijks aanstuurt. Een remote setter belt vanuit zijn eigen omgeving, werkt de uren die je afspreekt en zet de afspraak direct in jouw agenda. Je betaalt per uur, per afspraak of per seat, en schaalt per maand op en af.": {
-"en": "Office space in Amsterdam is expensive and an in-house SDR costs a desk, a laptop and someone to manage them daily on top of salary. A remote setter calls from their own environment, works the hours you agree and puts the meeting straight into your calendar. You pay per hour, per meeting or per seat, and scale up and down per month."
-},
 "Voor welke bedrijven het werkt": {
 "en": "Which companies it works for"
 },
@@ -2987,9 +2858,6 @@ window.L2T_I18N_DATA = {
 },
 "Wat het kost": {
 "en": "What it costs"
-},
-"Op het meest gekozen model betaal je het uurtarief van de setter plus 20 procent, bijvoorbeeld 37,50 per uur. Bij een afspraak per uur, wat onze setters op toegankelijke campagnes halen, is dat 37,50 per afspraak. Geen opstartkosten, geen recruitmentfee. De andere modellen staan op de": {
-"en": "On the most chosen model you pay the setter's hourly rate plus 20 percent, for example 37.50 per hour. At one meeting per hour, which our setters achieve on accessible campaigns, that is 37.50 per meeting. No setup costs, no recruitment fee. The other models are on the"
 },
 "homepage": {
 "en": "homepage"
@@ -3162,9 +3030,6 @@ window.L2T_I18N_DATA = {
 "Fee plus salaris en werkgeverslasten": {
 "en": "Fee plus salary and employer costs"
 },
-"Uurtarief plus 20 procent, commissie of 295 per seat": {
-"en": "Hourly rate plus 20 percent, commission or 295 per seat"
-},
 "Als het niet klikt": {
 "en": "If it doesn't click"
 },
@@ -3243,9 +3108,6 @@ window.L2T_I18N_DATA = {
 "Wat kost appointment setting uitbesteden gemiddeld?": {
 "en": "What does outsourcing appointment setting cost on average?"
 },
-"Bij een callbureau betaal je meestal een opstartfee plus een minimumafname per maand. Bij Link2Talent betaal je het uurtarief van de setter plus 20 procent, bijvoorbeeld 37,50 per uur, of een commissie per afspraak. Geen opstartkosten.": {
-"en": "At a call centre you usually pay a setup fee plus a minimum monthly commitment. At Link2Talent you pay the setter's hourly rate plus 20 percent, for example 37.50 per hour, or a commission per meeting. No setup costs."
-},
 "Bij Link2Talent binnen 14 dagen na akkoord, met garantie. Bij een callbureau twee tot zes weken, bij een eigen hire zes weken tot maanden.": {
 "en": "At Link2Talent within 14 days of signing, guaranteed. At a call centre two to six weeks, with your own hire six weeks to months."
 },
@@ -3263,9 +3125,6 @@ window.L2T_I18N_DATA = {
 },
 "Wat kost een appointment setter inhuren?": {
 "en": "What does hiring an appointment setter cost?"
-},
-"De drie modellen met rekenvoorbeelden": {
-"en": "The three models with worked examples"
 },
 "Tien setters,": {
 "en": "Ten setters,"
@@ -3342,9 +3201,6 @@ window.L2T_I18N_DATA = {
 "Tien afspraken per week in tien uur, 30 procent close": {
 "en": "Ten meetings per week in ten hours, 30 percent close"
 },
-"Uurtarief, performance en seat naast elkaar met rekenvoorbeelden": {
-"en": "Hourly rate, performance and seat side by side with worked examples"
-},
 "Remote setter aansturen: de eerste 30 dagen": {
 "en": "Managing a remote setter: the first 30 days"
 },
@@ -3377,9 +3233,6 @@ window.L2T_I18N_DATA = {
 },
 "Een belkantoor schaalt met tien setters van Link2Talent. Een afspraak per uur op toegankelijke campagnes, een per twee uur op moeilijkere.": {
 "en": "A call centre scales with ten setters from Link2Talent. One meeting per hour on accessible campaigns, one per two hours on harder ones."
-},
-"Case · Performance": {
-"en": "Case · Performance"
 },
 "Onze eigen setter op doorlopende commissie": {
 "en": "Our own setter on recurring commission"
@@ -3489,9 +3342,6 @@ window.L2T_I18N_DATA = {
 "op doorlopende commissie": {
 "en": "on recurring commission"
 },
-"Bij ons zusterbedrijf Link2Leads brengt een setter afspraken aan en wordt betaald per gesloten klant. Niet eenmalig, maar elke maand zolang die klant blijft. Zo ziet het performance-model er in de praktijk uit.": {
-"en": "At our sister company Link2Leads a setter brings in meetings and is paid per closed client. Not once, but every month for as long as that client stays. This is what the performance model looks like in practice."
-},
 "van het maandbedrag, per aangebrachte klant": {
 "en": "of the monthly fee, per client brought in"
 },
@@ -3518,9 +3368,6 @@ window.L2T_I18N_DATA = {
 },
 "Verkoop je een abonnement of een maandfee, dan is dit model het overwegen waard. De setter denkt mee over kwaliteit in plaats van aantallen, omdat hij pas verdient als de klant blijft. Welk model bij jouw aanbod past staat in": {
 "en": "If you sell a subscription or a monthly fee, this model is worth considering. The setter thinks about quality instead of numbers, because he only earns when the client stays. Which model fits your offer is in"
-},
-"Is dit het performance-model?": {
-"en": "Is this the performance model?"
 },
 "Ja, in de vorm van doorlopende commissie. Bij een eenmalige order is het meestal een vast bedrag per afspraak of per deal.": {
 "en": "Yes, in the form of recurring commission. For a one-off order it is usually a fixed amount per meeting or per deal."
@@ -3597,9 +3444,6 @@ window.L2T_I18N_DATA = {
 "moeilijker": {
 "en": "harder"
 },
-"Link2Leads · performance": {
-"en": "Link2Leads · performance"
-},
 "van het maandbedrag, elke maand": {
 "en": "of the monthly fee, every month"
 },
@@ -3647,9 +3491,6 @@ window.L2T_I18N_DATA = {
 },
 "Hoeveel uur per week daarbij past": {
 "en": "How many hours per week fit that"
-},
-"Welk model het beste aansluit: uurtarief, performance of seat": {
-"en": "Which model fits best: hourly rate, performance or seat"
 },
 "Wat een afspraak en een nieuwe klant je kost": {
 "en": "What a meeting and a new client cost you"
@@ -3846,15 +3687,6 @@ window.L2T_I18N_DATA = {
 "inhuren?": {
 "en": "cost to hire?"
 },
-"De prijs van een setter is geen geheim. Hier staan de drie modellen, wat een afspraak per model kost en hoe je dat naast een SDR in dienst legt.": {
-"en": "The price of a setter is no secret. Here are the three models, what a meeting costs per model and how to put that next to an in-house SDR."
-},
-"Kort antwoord: op het uurtarief-model betaal je het tarief van de setter plus 20 procent, bijvoorbeeld 37,50 per uur bij een setter van 30. Bij een afspraak per uur is dat 37,50 per afspraak. Geen recruitmentfee, geen opstartkosten, per maand op- en afschalen.": {
-"en": "Short answer: on the hourly-rate model you pay the setter's rate plus 20 percent, for example 37.50 per hour for a setter at 30. At one meeting per hour that is 37.50 per meeting. No recruitment fee, no setup costs, scale up and down per month."
-},
-"De drie modellen": {
-"en": "The three models"
-},
 "Model": {
 "en": "Model"
 },
@@ -3864,20 +3696,11 @@ window.L2T_I18N_DATA = {
 "Wanneer het past": {
 "en": "When it fits"
 },
-"Tarief van de setter plus 20 procent bemiddelingsfee. Setter 30 per uur wordt 37,50.": {
-"en": "Setter's rate plus 20 percent placement fee. Setter at 30 per hour becomes 37.50."
-},
 "Als je voorspelbare kosten wilt en zelf aanstuurt. Het meest gekozen model.": {
 "en": "If you want predictable costs and manage yourself. The most chosen model."
 },
-"Commissie per geboekte afspraak of per gesloten klant, plus een kleine bemiddelingsfee.": {
-"en": "Commission per booked meeting or per closed client, plus a small placement fee."
-},
 "Als het resultaat eenduidig meetbaar is en je alleen bij resultaat wilt betalen.": {
 "en": "If the result is clearly measurable and you only want to pay on results."
-},
-"295 per maand per setter.": {
-"en": "295 per month per setter."
 },
 "Als je structurele capaciteit wilt met alles via het platform geregeld.": {
 "en": "If you want structural capacity with everything arranged through the platform."
@@ -3918,9 +3741,6 @@ window.L2T_I18N_DATA = {
 "Naast een callbureau": {
 "en": "Next to a call centre"
 },
-"Een callbureau rekent meestal een opstartfee en een minimumafname, en de beller is wie er die dag beschikbaar is. Bij ons kies je de setter zelf, stuur je hem aan als een eigen collega en betaal je per uur, per afspraak of per seat. De vergelijking op negen punten staat op de": {
-"en": "A call centre usually charges a setup fee and a minimum commitment, and the caller is whoever is available that day. With us you choose the setter yourself, manage them like a colleague of your own and pay per hour, per meeting or per seat. The nine-point comparison is on the"
-},
 "Zijn er opstartkosten?": {
 "en": "Are there setup costs?"
 },
@@ -3932,9 +3752,6 @@ window.L2T_I18N_DATA = {
 },
 "Wat bepaalt het uurtarief van de setter?": {
 "en": "What determines the setter's hourly rate?"
-},
-"Ervaring en beschikbaarheid. De meeste setters zitten rond de 30 per uur; daar komt onze fee van 20 procent bovenop.": {
-"en": "Experience and availability. Most setters are around 30 per hour; our 20 percent fee comes on top."
 },
 "De benchmark uit onze eigen plaatsingen": {
 "en": "The benchmark from our own placements"
@@ -3980,9 +3797,6 @@ window.L2T_I18N_DATA = {
 },
 "Fee als percentage van het jaarsalaris, plus salaris": {
 "en": "Fee as a percentage of annual salary, plus salary"
-},
-"Uurtarief plus 20 procent, commissie of seat": {
-"en": "Hourly rate plus 20 percent, commission or seat"
 },
 "Contract uitzitten of afkopen": {
 "en": "Sit out the contract or buy it off"
@@ -4041,9 +3855,6 @@ window.L2T_I18N_DATA = {
 "Is een platform duurder dan een freelancer?": {
 "en": "Is a platform more expensive than a freelancer?"
 },
-"Per uur ja, met de fee van 20 procent. Daar staat tegenover dat selectie, contract, betaling en wisselen geregeld zijn. Wie dat zelf doet, betaalt het in tijd.": {
-"en": "Per hour yes, with the 20 percent fee. In return, selection, contract, payment and switching are taken care of. Whoever does that themselves pays in time."
-},
 "Appointment setting bureaus in Nederland vergeleken": {
 "en": "Appointment setting agencies in the Netherlands compared"
 },
@@ -4061,9 +3872,6 @@ window.L2T_I18N_DATA = {
 },
 "Uit onze eigen plaatsingen: een afspraak per uur op toegankelijke campagnes, een per twee uur op moeilijke. Wat het bepaalt en hoe je het doorrekent.": {
 "en": "From our own placements: one meeting per hour on accessible campaigns, one per two hours on hard ones. What determines it and how to work it out."
-},
-"Uurtarief plus 20 procent, commissie per afspraak of 295 per seat. Met rekenvoorbeelden per afspraak en per nieuwe klant.": {
-"en": "Hourly rate plus 20 percent, commission per meeting or 295 per seat. With worked examples per meeting and per new client."
 },
 "Wat je zelf doet in de eerste maand zodat een setter binnen drie weken op de benchmark zit.": {
 "en": "What you do yourself in the first month so a setter reaches the benchmark within three weeks."
@@ -4233,9 +4041,6 @@ window.L2T_I18N_DATA = {
 "Jij stuurt aan op resultaat, zoals bij een eigen collega": {
 "en": "You manage on results, like with your own colleague"
 },
-"Extra setter erbij, van parttime naar fulltime of wisselen van model: per maand": {
-"en": "An extra setter, part-time to full-time or switching model: monthly"
-},
 "Liever ook het gesprek uit handen? Dan zetten we er een closer naast": {
 "en": "Rather hand off the sales call too? Then we add a closer"
 },
@@ -4368,9 +4173,6 @@ window.L2T_I18N_DATA = {
 "Op basis van je aanbod, je instroom en je doelgroep rekenen we uit wat een setter bij jou realistisch zet. Eerlijk, ook als het antwoord is dat een setter nu nog te vroeg is.": {
 "en": "Based on your offer, your inflow and your audience, we calculate what a setter realistically books for you. Honest, even if the answer is that a setter is still too early."
 },
-"bij jou past.": {
-"en": "fits you."
-},
 "Alle modellen werken hetzelfde: jij stuurt de setter aan, wij leveren de capaciteit en regelen contract, betaling en rapportage. Per maand op- en afschalen.": {
 "en": "All models work the same: you manage the setter, we supply the capacity and handle contract, payment and reporting. Scale up and down monthly."
 },
@@ -4389,9 +4191,6 @@ window.L2T_I18N_DATA = {
 "Commissie per geboekte afspraak": {
 "en": "Commission per booked meeting"
 },
-"plus een kleine bemiddelingsfee": {
-"en": "plus a small placement fee"
-},
 "Geen vaste lasten, schaalbaar op volume": {
 "en": "No fixed costs, scalable on volume"
 },
@@ -4400,9 +4199,6 @@ window.L2T_I18N_DATA = {
 },
 "Voorspelbare maandkosten": {
 "en": "Predictable monthly costs"
-},
-"bemiddelingsfee op het setter-tarief": {
-"en": "placement fee on the setter rate"
 },
 "Jij bepaalt het uurtarief": {
 "en": "You set the hourly rate"
@@ -4424,9 +4220,6 @@ window.L2T_I18N_DATA = {
 },
 "Vaste prijs per setter": {
 "en": "Fixed price per setter"
-},
-"per maand per seat": {
-"en": "per month per seat"
 },
 "Direct inzetbaar": {
 "en": "Ready to deploy"
@@ -4466,9 +4259,6 @@ window.L2T_I18N_DATA = {
 },
 "Digitale contracten, automatisch opgesteld op basis van het gekozen model. Ondertekenen in de app.": {
 "en": "Digital contracts, drawn up automatically based on the chosen model. Sign in the app."
-},
-"Automatisch op basis van uren of performance. Geen handmatig bijhouden en geen discussie achteraf.": {
-"en": "Automatic, based on hours or performance. No manual tracking and no discussion afterwards."
 },
 "Activiteit, geboekte afspraken en uren, altijd actueel. Zonder zelf iets bij te houden.": {
 "en": "Activity, booked meetings and hours, always up to date. Without tracking anything yourself."
@@ -4761,9 +4551,6 @@ window.L2T_I18N_DATA = {
 "Case · Onze eigen setter bij": {
 "en": "Case · Our own setter at"
 },
-"· Performance": {
-"en": "· Performance"
-},
 "Onze eigen setter krijgt tien procent van het maandbedrag per klant die hij aanbrengt, zolang die klant blijft. Geen vaste kosten voor ons.": {
 "en": "Our own setter earns ten percent of the monthly fee for each client he brings in, for as long as that client stays. No fixed costs for us."
 },
@@ -4926,9 +4713,6 @@ window.L2T_I18N_DATA = {
 "Callbureaus, SDR-as-a-service, freelanceplatforms, recruitmentbureaus en Link2Talent op zes punten vergeleken. Met de vragen die je elke aanbieder stelt.": {
 "en": "Call agencies, SDR as a service, freelance platforms, recruiters and Link2Talent compared on six points. With the questions to ask every provider."
 },
-"Performance, uurtarief of seat: welk model past bij hoe meetbaar je resultaat is en hoeveel invloed de setter heeft. De drie modellen naast elkaar.": {
-"en": "Performance, hourly rate or seat: which model fits how measurable your result is and how much the setter controls. The three models side by side."
-},
 "Salescapaciteit uitbesteden: wat wel? | Link2Talent": {
 "en": "Outsourcing sales capacity: what to hand over | Link2Talent"
 },
@@ -4952,9 +4736,6 @@ window.L2T_I18N_DATA = {
 },
 "Een remote setter is logisch als prospecting en opvolging je bottleneck zijn. Vier vragen die dat duidelijk maken, plus wat je zelf geregeld moet hebben.": {
 "en": "A remote setter makes sense when prospecting and follow-up are your bottleneck. Four questions that make it clear, plus what you need in place."
-},
-"Uurtarief plus 20 procent, commissie per afspraak of 295 per maand per seat. De drie modellen van Link2Talent met rekenvoorbeelden.": {
-"en": "Hourly rate plus 20 percent, commission per meeting or 295 a month per seat. The three Link2Talent models with worked examples."
 },
 "Case: tien setters bij een belkantoor | Link2Talent": {
 "en": "Case: ten setters at a call agency | Link2Talent"
@@ -5043,9 +4824,6 @@ window.L2T_I18N_DATA = {
 "Cv, werkervaring, beschikbaarheid en tarief": {
 "en": "CV, work experience, availability and rate"
 },
-"Gegevens over je prestaties bij een opdracht, zoals afspraken en uren": {
-"en": "Data about your performance on an assignment, such as appointments and hours"
-},
 "Gegevens voor de uitbetaling en facturatie": {
 "en": "Data for payment and invoicing"
 },
@@ -5069,9 +4847,6 @@ window.L2T_I18N_DATA = {
 },
 "Waarom we dit doen en op welke grond": {
 "en": "Why we do this and on what basis"
-},
-"Opdrachten uitvoeren, matchen, plannen en factureren: uitvoering van een overeenkomst": {
-"en": "Running assignments, matching, scheduling and invoicing: performance of a contract"
 },
 "Kandidaten werven en beoordelen: gerechtvaardigd belang, en toestemming als wij je gegevens langer bewaren": {
 "en": "Recruiting and assessing candidates: legitimate interest, and consent if we keep your data longer"
@@ -5207,5 +4982,179 @@ window.L2T_I18N_DATA = {
 },
 "E-mail:": {
 "en": "Email:"
+},
+
+/* ── Eigen setter via Link2Talent (dec 2026) ── */
+", kost een nieuwe klant 100 tot 200 euro aan setterkosten. Zet daar je ordergrootte naast en de beslissing is een rekensom.": {
+"en": ", a new client costs 100 to 200 euros in setter costs. Put your order size next to that and the decision is simple arithmetic."
+},
+"Alles wat met sales te maken heeft, ook bestaande contacten": {
+"en": "Everything sales-related, including existing contacts"
+},
+"Belt koud, volgt mails en reacties op en zet afspraken in je agenda": {
+"en": "Cold calls, follows up on emails and replies and books meetings in your calendar"
+},
+"Bij een callbureau betaal je meestal een opstartfee plus een minimumafname per maand. Bij Link2Talent betaal je een uurtarief, vanaf 30 euro per uur all-in. Geen opstartkosten.": {
+"en": "With a call agency you usually pay a setup fee plus a monthly minimum. With Link2Talent you pay an hourly rate, from 30 euros per hour all-in. No setup costs."
+},
+"Bij ons zusterbedrijf Link2Leads brengt een setter afspraken aan en wordt betaald per gesloten klant. Niet eenmalig, maar elke maand zolang die klant blijft. Zo ziet commissie er in de praktijk uit.": {
+"en": "At our sister company Link2Leads a setter brings in meetings and is paid per closed client. Not once, but every month for as long as that client stays. This is what commission looks like in practice."
+},
+"Binnen 14 dagen actief. Dat is onze garantie.": {
+"en": "Active within 14 days. That is our guarantee."
+},
+"Case · Commissie": {
+"en": "Case · Commission"
+},
+"· Commissie": {
+"en": "· Commission"
+},
+"Commissie op deals": {
+"en": "Commission on deals"
+},
+"kan er los bovenop, als je dat wilt": {
+"en": "can be added on top, if you want"
+},
+"Dat kan fulltime of parttime. Wat dat kost staat in": {
+"en": "That can be full-time or part-time. What it costs is in"
+},
+"De meeste vraag die bij ons binnenkomt is een setter, omdat het maken van afspraken het eerste is wat wegvalt zodra een bedrijf het druk krijgt. Closers plaatsen we ook, meestal bij bedrijven die al een setter hebben draaien en merken dat het gesprek zelf de bottleneck wordt. Wat dat kost staat in": {
+"en": "Most requests we get are for a setter, because booking meetings is the first thing that slips once a company gets busy. We also place closers, usually at companies that already have a setter running and notice the conversation itself becomes the bottleneck. What that costs is in"
+},
+"De prijs per afspraak hangt af van hoeveel afspraken de setter per uur zet. Uit onze plaatsingen: een per uur op toegankelijke campagnes, een per twee uur op moeilijkere. Bij 30 euro per uur is een afspraak dus 30 tot 60 euro.": {
+"en": "The price per meeting depends on how many meetings the setter books per hour. From our placements: one per hour on accessible campaigns, one per two hours on harder ones. At 30 euros per hour a meeting therefore costs 30 to 60 euros."
+},
+"De prijs van een setter is geen geheim. Hier staat wat een setter per uur kost, wat een afspraak dan kost en hoe je dat naast een SDR in dienst legt.": {
+"en": "The price of a setter is no secret. Here is what a setter costs per hour, what a meeting then costs and how that compares with an in-house SDR."
+},
+"Een callbureau rekent meestal een opstartfee en een minimumafname, en de beller is wie er die dag beschikbaar is. Bij ons kies je de setter zelf, stuur je hem aan als een eigen collega en betaal je per gewerkt uur. De vergelijking op negen punten staat op de": {
+"en": "A call agency usually charges a setup fee and a monthly minimum, and the caller is whoever is available that day. With us you choose the setter yourself, manage them like your own colleague and pay per hour worked. The nine-point comparison is on the"
+},
+"Een eigen setter in je team": {
+"en": "Your own setter in your team"
+},
+"Een eigen setter,": {
+"en": "Your own setter,"
+},
+"tegen een uurtarief.": {
+"en": "at an hourly rate."
+},
+"Een setter vanaf 30 euro per uur all-in. Met rekenvoorbeelden per afspraak en per nieuwe klant.": {
+"en": "A setter from 30 euros per hour all-in. With worked examples per meeting and per new client."
+},
+"Een uurtarief, vanaf 30 euro per uur all-in. Daar zit alles in: de setter, de selectie, het contract, de betaling en de rapportage. Er is geen vast maandbedrag, je betaalt de uren die de setter werkt. Wil je de setter extra laten verdienen op wat hij binnenhaalt, dan kan een commissie op deals er los bovenop.": {
+"en": "An hourly rate, from 30 euros per hour all-in. Everything is included: the setter, the selection, the contract, the payment and the reporting. There is no fixed monthly fee; you pay the hours the setter works. Want the setter to earn extra on what they bring in? Then a commission on deals can be added on top."
+},
+"Een uurtarief, vanaf 30 euro per uur all-in. Daarvoor doet de setter alles wat met sales te maken heeft: koud bellen, mails en reacties opvolgen en afspraken in je agenda zetten. Geen vast maandbedrag, geen recruitmentfee en geen opstartkosten. Commissie op deals kan er los bovenop. Reken het door op de": {
+"en": "An hourly rate, from 30 euros per hour all-in. For that the setter does everything sales-related: cold calling, following up on emails and replies and booking meetings in your calendar. No fixed monthly fee, no recruitment fee and no setup costs. Commission on deals can be added on top. Run the numbers on the"
+},
+"Ervaring en beschikbaarheid. Het uurtarief begint bij 30 euro per uur all-in, inclusief onze fee.": {
+"en": "Experience and availability. The hourly rate starts at 30 euros per hour all-in, including our fee."
+},
+"Geen recruitmentfee, geen opstartkosten. Hoeveel uur je nodig hebt rekenen we door in het": {
+"en": "No recruitment fee, no setup costs. We work out how many hours you need in the"
+},
+"Geen vast maandbedrag": {
+"en": "No fixed monthly fee"
+},
+"Geen. Je betaalt per gewerkt uur en schaalt per maand op en af.": {
+"en": "None. You pay per hour worked and scale up or down monthly."
+},
+"Het uurtarief met rekenvoorbeelden": {
+"en": "The hourly rate with worked examples"
+},
+"In je overeenkomst": {
+"en": "In your agreement"
+},
+"Ja, los bovenop het uurtarief. Een commissie op deals die de setter binnenhaalt, als je hem extra wilt laten meedenken over kwaliteit.": {
+"en": "Yes, on top of the hourly rate. A commission on deals the setter brings in, if you want them to think along about quality."
+},
+"Ja, per maand. Extra setter erbij of van parttime naar fulltime regel je via het platform. Stoppen kan per maand, zonder verborgen voorwaarden.": {
+"en": "Yes, monthly. Adding a setter or going from part-time to full-time is arranged through the platform. You can stop monthly, without hidden conditions."
+},
+"Ja. Ons uitgangspunt is een uurtarief, vanaf 30 euro per uur all-in. Een commissie op deals kan er los bovenop.": {
+"en": "Yes. Our starting point is an hourly rate, from 30 euros per hour all-in. A commission on deals can be added on top."
+},
+"Je betaalt een uurtarief, vanaf 30 euro per uur all-in. Bij een afspraak per uur, wat onze setters op toegankelijke campagnes halen, is dat vanaf 30 euro per afspraak. Geen opstartkosten, geen recruitmentfee. Meer over de prijs staat op de": {
+"en": "You pay an hourly rate, from 30 euros per hour all-in. At one meeting per hour, which our setters achieve on accessible campaigns, that is from 30 euros per meeting. No setup costs, no recruitment fee. More about the price is on the"
+},
+"Kan dit naast het uurtarief?": {
+"en": "Can this sit alongside the hourly rate?"
+},
+"Kan er een commissie bij?": {
+"en": "Can a commission be added?"
+},
+"Kantoorruimte in Amsterdam is duur en een SDR in dienst kost naast salaris ook een bureau, een laptop en iemand die hem dagelijks aanstuurt. Een remote setter belt vanuit zijn eigen omgeving, werkt de uren die je afspreekt en zet de afspraak direct in jouw agenda. Je betaalt per gewerkt uur en schaalt per maand op en af.": {
+"en": "Office space in Amsterdam is expensive, and an in-house SDR costs a desk, a laptop and someone to manage them daily on top of salary. A remote setter calls from their own environment, works the hours you agree and puts the meeting straight into your calendar. You pay per hour worked and scale up or down monthly."
+},
+"Kort antwoord: je betaalt een uurtarief, vanaf 30 euro per uur all-in. Bij een afspraak per uur is dat vanaf 30 euro per afspraak. Geen recruitmentfee, geen opstartkosten, per maand op- en afschalen.": {
+"en": "Short answer: you pay an hourly rate, from 30 euros per hour all-in. At one meeting per hour that is from 30 euros per meeting. No recruitment fee, no setup costs, scale up or down monthly."
+},
+"Negen praktische artikelen over rollen, modellen, kosten en aansturing, plus de": {
+"en": "Nine practical articles on roles, models, costs and management, plus the"
+},
+"Per uur soms wel, want onze fee zit in het uurtarief vanaf 30 euro. Daar staat tegenover dat selectie, contract, betaling en wisselen geregeld zijn. Wie dat zelf doet, betaalt het in tijd.": {
+"en": "Per hour sometimes, because our fee is included in the hourly rate from 30 euros. In return, selection, contract, payment and switching are taken care of. If you do that yourself, you pay for it in time."
+},
+"ROI op setterkosten (€1.200/mnd)": {
+"en": "ROI on setter costs (€1,200/mo)"
+},
+"Remote setters en closers, binnen 14 dagen actief, vanaf 30 euro per uur en de vergelijking met zelf aannemen.": {
+"en": "Remote setters and closers, active within 14 days, from 30 euros per hour, and the comparison with hiring yourself."
+},
+"Uurtarief vanaf 30 euro all-in": {
+"en": "Hourly rate from 30 euros all-in"
+},
+"Vastgelegd in je overeenkomst.": {
+"en": "Set out in your agreement."
+},
+"Verkoop je een abonnement of een maandfee, dan is dit model het overwegen waard. De setter denkt mee over kwaliteit in plaats van aantallen, omdat hij pas verdient als de klant blijft. Wat een setter per uur kost staat in": {
+"en": "If you sell a subscription or a monthly fee, this model is worth considering. The setter thinks about quality rather than numbers, because they only earn if the client stays. What a setter costs per hour is in"
+},
+"Voor dat uurtarief doet de setter alles wat met sales te maken heeft. Hij belt koud naar bedrijven die je nog niet sprak, volgt mails en reacties op, belt bestaande contacten en wie niet reageerde, en zet de afspraken in je agenda.": {
+"en": "For that hourly rate the setter does everything sales-related. They cold call companies you have not spoken to yet, follow up on emails and replies, call existing contacts and anyone who did not reply, and book the meetings in your calendar."
+},
+"Welke capaciteit past bij jou?": {
+"en": "What capacity suits you?"
+},
+"vanaf €30/uur all-in · 10 uur per week · ~4 weken per maand": {
+"en": "from €30/hr all-in · 10 hours per week · ~4 weeks per month"
+},
+"vanaf, per uur, all-in": {
+"en": "from, per hour, all-in"
+},
+"wat een setter kost": {
+"en": "what a setter costs"
+},
+"≈ €1.200/mnd": {
+"en": "≈ €1,200/mo"
+},
+"Hoeveel uur je nodig hebt rekenen we door in het": {
+"en": "We work out how many hours you need in the"
+},
+
+/* ── Eigen setter via Link2Talent (dec 2026) ── */
+"Gegevens over je prestaties bij een opdracht, zoals afspraken en uren": {
+"en": "Data about your performance on an assignment, such as appointments and hours"
+},
+"Opdrachten uitvoeren, matchen, plannen en factureren: uitvoering van een overeenkomst": {
+"en": "Running assignments, matching, scheduling and invoicing: performance of a contract"
+},
+"Prijs": {
+"en": "Price"
+},
+"€30": {
+"en": "€30"
+},
+
+/* ── Eigen setter via Link2Talent (dec 2026) ── */
+"vanaf": {
+"en": "from"
+},
+"per uur, all-in": {
+"en": "per hour, all-in"
+},
+"Wat zit er in het uurtarief?": {
+"en": "What is included in the hourly rate?"
 }
 };
