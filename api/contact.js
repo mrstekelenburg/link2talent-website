@@ -44,7 +44,7 @@ const KIND = {
   scan: {
     subject: 'Je capaciteitsscan is aangevraagd',
     h1: () => 'Je capaciteitsscan is aangevraagd',
-    intro: 'We rekenen uit hoeveel afspraken een setter in jouw situatie per week realistisch zet, hoeveel uur daarbij past en welk model daar het beste bij aansluit. Je krijgt het binnen een werkdag, met een eerlijk oordeel of een setter nu al logisch is.',
+    intro: 'We rekenen uit hoeveel afspraken een setter in jouw situatie per week realistisch zet, hoeveel uur daarbij past en wat dat kost. Je krijgt het binnen een werkdag, met een eerlijk oordeel of een setter nu al logisch is.',
     label: 'Je situatie',
     next: 'De capaciteitsscan komt binnen een werkdag in je mailbox. Wil je de uitkomst direct doorpraten, plan dan hieronder het gratis matchgesprek. Dat hoeft niet.',
     footer: 'Je ontvangt deze mail omdat je de gratis capaciteitsscan op link2talent.nl hebt aangevraagd.'
