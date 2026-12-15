@@ -1,3 +1,7 @@
+**15 december 2026: haperen opgelost**
+- De bewegende gloed op de achtergrond (`#bg-canvas`) wordt nu op 1/8 grootte getekend, 30 keer per seconde. Zelfde uiterlijk, veel minder rekenwerk. Op alle pagina's met die achtergrond.
+- Geen tekstwijzigingen, dus geen vertalingen nodig.
+
 **15 december 2026: lijn die zichzelf tekent bij het scrollen, en twee correcties**
 - Nieuw: `assets/flowlijn.js`. Boven het blauwe garantieblok tekent een lijn zichzelf mee met het scrollen en loopt het blok in.
 - Cases: een kaart in de carrousel verspringt niet meer als je er met de muis op staat.

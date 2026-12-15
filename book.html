@@ -604,8 +604,12 @@ nav {
   let W, H;
 
   function resize() {
-    W = canvas.width  = window.innerWidth;
-    H = canvas.height = window.innerHeight;
+    // Op 1/8 grootte tekenen en door de browser laten oprekken: zelfde zachte gloed, fractie van het rekenwerk
+    W = window.innerWidth;
+    H = window.innerHeight;
+    canvas.width  = Math.ceil(W / 8);
+    canvas.height = Math.ceil(H / 8);
+    ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
   }
   resize();
   window.addEventListener('resize', resize, { passive: true });
@@ -630,8 +634,12 @@ nav {
     scrollY = window.scrollY;
   }, { passive: true });
 
+  let vorige = 0;
   function draw(now) {
-    smoothScrollY += (scrollY - smoothScrollY) * 0.05;
+    requestAnimationFrame(draw);
+    if (now - vorige < 30) return; // rustig bewegend, 30 beelden per seconde is genoeg
+    vorige = now;
+    smoothScrollY += (scrollY - smoothScrollY) * 0.0975;
 
     ctx.clearRect(0, 0, W, H);
     ctx.fillStyle = '#08090C';
@@ -662,7 +670,7 @@ nav {
       grad.addColorStop(0.75, `rgba(${o.color},0.005)`);
       grad.addColorStop(1,    `rgba(${o.color},0)`);
 
-      ctx.filter = 'blur(80px)';
+      ctx.filter = 'blur(10px)';
       ctx.beginPath();
       ctx.arc(cx, cy, r, 0, Math.PI * 2);
       ctx.fillStyle = grad;
@@ -670,7 +678,6 @@ nav {
     });
 
     ctx.filter = 'none';
-    requestAnimationFrame(draw);
   }
 
   requestAnimationFrame(draw);
