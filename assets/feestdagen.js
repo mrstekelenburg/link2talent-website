@@ -223,15 +223,6 @@
       '<path d="M32 6 L50 30 L40 30 L54 50 L10 50 L24 30 L14 30 Z" fill="#2F7D4F"/>' +
       '<path d="M32 2 l2.4 5 5.4 .6 -4 3.6 1.2 5.3 -5 -2.8 -5 2.8 1.2 -5.3 -4 -3.6 5.4 -.6 z" fill="#FFD166"/>' +
       '<circle cx="26" cy="26" r="2.4" fill="#FF5A5A"/><circle cx="38" cy="36" r="2.4" fill="#5B8FF5"/><circle cx="22" cy="44" r="2.4" fill="#FFD166"/><circle cx="42" cy="46" r="2.4" fill="#F472B6"/></svg>',
-    slee: '<svg viewBox="0 0 220 50" aria-hidden="true" fill="rgba(240,239,237,.85)">' +
-      // rendieren
-      '<g><path d="M140 30 q10 -6 20 0 l2 10 h-3 l-2 -7 h-14 l-2 7 h-3 z"/><path d="M160 24 l5 -6 l4 2 l-2 4 l4 -1 l-1 3 l-6 2 z"/><path d="M165 18 l-2 -6 M167 18 l3 -6" stroke="rgba(240,239,237,.85)" stroke-width="1.4"/></g>' +
-      '<g transform="translate(36 0)"><path d="M140 30 q10 -6 20 0 l2 10 h-3 l-2 -7 h-14 l-2 7 h-3 z"/><path d="M160 24 l5 -6 l4 2 l-2 4 l4 -1 l-1 3 l-6 2 z"/><path d="M165 18 l-2 -6 M167 18 l3 -6" stroke="rgba(240,239,237,.85)" stroke-width="1.4"/><circle cx="170" cy="22" r="1.8" fill="#FF5A5A"/></g>' +
-      // teugels en slee met kerstman
-      '<path d="M100 34 L142 32" stroke="rgba(240,239,237,.6)" stroke-width="1" fill="none"/>' +
-      '<path d="M40 30 h58 q6 0 6 6 v2 h-64 z"/><path d="M36 44 h66 q6 0 8 -4" stroke="rgba(240,239,237,.85)" stroke-width="2.2" fill="none"/>' +
-      '<circle cx="74" cy="20" r="6" fill="#F0D2B6"/><path d="M66 30 q0 -12 16 -10 l2 10 z" fill="#C8102E"/><path d="M68 18 q6 -12 14 -2 l4 -2" fill="#C8102E"/><circle cx="87" cy="14" r="2" fill="#fff"/>' +
-      '<path d="M44 30 q-2 -12 10 -10 q8 2 6 10 z" fill="#6B4226"/></svg>',
     oliebol: '<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="52" rx="24" ry="5" fill="#F0EFED" opacity=".9"/>' +
       '<circle cx="32" cy="36" r="17" fill="#B9773A"/><circle cx="26" cy="30" r="4" fill="#3A2416"/><circle cx="38" cy="38" r="3.2" fill="#3A2416"/>' +
       '<circle cx="34" cy="27" r="2.6" fill="#3A2416"/><path d="M18 30 q8 -10 26 -6 q-6 -4 -14 -2 q-8 2 -12 8 z" fill="#fff" opacity=".9"/>' +
@@ -258,7 +249,6 @@
         slinger('lampjes');
         hoek(SVG.boom, false);
         vallen('sneeuw');
-        vlieger(SVG.slee, klein ? 150 : 220, klein ? 34 : 50, 150000, 12000);
         break;
       case 'oudnieuw':
         hoek(SVG.oliebol, true);
