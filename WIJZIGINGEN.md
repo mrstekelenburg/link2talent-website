@@ -1,3 +1,8 @@
+**15 december 2026: lijn die zichzelf tekent bij het scrollen, en twee correcties**
+- Nieuw: `assets/flowlijn.js`. Boven het blauwe garantieblok tekent een lijn zichzelf mee met het scrollen en loopt het blok in.
+- Cases: een kaart in de carrousel verspringt niet meer als je er met de muis op staat.
+- Geen tekstwijzigingen, dus geen vertalingen nodig.
+
 **26 november 2026: privacyverklaring herschreven en cookiemelding**
 - `privacy.html` herschreven: Link2Talent als handelsnaam van Link2Group vof, gegevens van opdrachtgevers, setters, closers, kandidaten en bezoekers, grondslagen, afspraken met setters over gegevens van opdrachtgevers, bewaartermijnen (kandidaten 4 weken, met toestemming 1 jaar), ontvangers en doorgifte buiten de EER, alle rechten en een eigen sectie Cookies (`/privacy#cookies`) met knop om de keuze te wijzigen.
 - `assets/tracking.js`: Google Analytics en de Meta Pixel laden pas na akkoord in een cookiemelding. Keuze 12 maanden in `localStorage` onder `l2t_consent`. `l2tCookies()` opent de melding opnieuw. Pixel-ID nu in `tracking.js`.
