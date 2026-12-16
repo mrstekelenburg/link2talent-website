@@ -1,3 +1,7 @@
+**16 december 2026: 4,8 op basis van 20+ reviews**
+- Overal "4,8 op basis van 20+ reviews via Google, WhatsApp en mail" (17 op Google plus 5 WhatsApp- en mailreacties, samen 22, gemiddeld 4,8). Waar geen bron bij staat, is het Google-logo vervangen door een ster. Structured data op 22.
+- Engels in de i18n-data. Zelfde op de andere sites.
+
 **15 december 2026: haperen opgelost**
 - De bewegende gloed op de achtergrond (`#bg-canvas`) wordt nu op 1/8 grootte getekend, 30 keer per seconde. Zelfde uiterlijk, veel minder rekenwerk. Op alle pagina's met die achtergrond.
 - Geen tekstwijzigingen, dus geen vertalingen nodig.

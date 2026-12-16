@@ -1,5 +1,14 @@
 /* Link2Talent i18n data — NL is de brontaal. Sleutels = exacte Nederlandse tekst. */
 window.L2T_I18N_DATA = {
+"20+ reviews": {
+"en": "20+ reviews"
+},
+"op basis van 20+ reviews via Google, WhatsApp en mail": {
+"en": "based on 20+ reviews via Google, WhatsApp and email"
+},
+"4,8 van 5 sterren op basis van 20+ reviews": {
+"en": "4.8 out of 5 stars based on 20+ reviews"
+},
 "16 Google-reviews": {
 "en": "16 Google reviews"
 },
