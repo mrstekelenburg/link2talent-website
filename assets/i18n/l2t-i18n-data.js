@@ -3,8 +3,8 @@ window.L2T_I18N_DATA = {
 "20+ reviews": {
 "en": "20+ reviews"
 },
-"op basis van 20+ reviews via Google, WhatsApp en mail": {
-"en": "based on 20+ reviews via Google, WhatsApp and email"
+"op basis van 20+ reviews": {
+"en": "based on 20+ reviews"
 },
 "4,8 van 5 sterren op basis van 20+ reviews": {
 "en": "4.8 out of 5 stars based on 20+ reviews"
