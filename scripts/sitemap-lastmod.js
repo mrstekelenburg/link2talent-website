@@ -31,7 +31,7 @@ xml = xml.replace(/<url>([\s\S]*?)<\/url>/g, (blok, inhoud) => {
   const loc = (inhoud.match(/<loc>([^<]+)<\/loc>/) || [])[1];
   if (!loc) return blok;
   const file = fileFor(new URL(loc).pathname);
-  if (!file) { missend.push(loc); return blok; }
+  if (!file) { missend.push(loc); gewijzigd++; return ''; } // pagina bestaat niet meer
   const datum = laatsteWijziging(file);
   if (!datum) return blok;
   if (/<lastmod>[^<]*<\/lastmod>/.test(inhoud)) {

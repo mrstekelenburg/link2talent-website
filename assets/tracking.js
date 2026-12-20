@@ -117,13 +117,54 @@
 
   var META = { booking_confirmed: 'Schedule', questionnaire_completed: 'Lead', contact_submitted: 'Lead' };
 
+  // ---- Anonieme teller van de route naar een matchgesprek ----
+  // Geen cookie en niets opgeslagen in de browser, dus ook zonder toestemming.
+  // Elke stap telt per geopende pagina een keer. Zie api/teller.js.
+  var TELLER = {
+    home_agenda_datum: 'datum', home_agenda_tijd: 'tijd',
+    book_step_2_gegevens: 'gegevens', book_snelboeken: 'gegevens', booking_confirmed: 'geboekt',
+    contact_submitted: 'contact', scan_submitted: 'contact', whatsapp_click: 'whatsapp'
+  };
+  var geteld = {};
+  function tel(stap) {
+    if (!stap || geteld[stap] || !/(^|\.)link2talent\.nl$/.test(location.hostname) || navigator.webdriver) return;
+    geteld[stap] = true;
+    try {
+      var bron = new URLSearchParams(location.search).get('utm_source') || '';
+      if (!bron && document.referrer) bron = new URL(document.referrer).hostname.replace(/^www\./, '');
+      if (/(^|\.)link2talent\.nl$/.test(bron)) bron = 'eigen-site';
+      fetch('/api/teller', {
+        method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ stap: stap, pad: location.pathname, bron: bron, apparaat: window.innerWidth <= 760 ? 'mobiel' : 'desktop' })
+      }).catch(function () {});
+    } catch (e) {}
+  }
+  document.addEventListener('click', function (e) {
+    var l = e.target.closest && e.target.closest('a[href$="#plan"],a[href^="/book"]');
+    if (l) tel('fitcheckknop');
+  }, true);
+  function kijkAgenda() {
+    var p = document.querySelector('#plan .hag-card');
+    if (!p || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { io.disconnect(); tel('agenda_gezien'); }
+    }, { threshold: 0.3 });
+    io.observe(p);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', kijkAgenda);
+  else kijkAgenda();
+
   window.l2tTrack = function (name, params) {
+    tel(TELLER[name]);
     if (window.gtag) window.gtag('event', name, params || {});
     if (window.fbq) {
       if (META[name]) fbq('track', META[name]);
       else fbq('trackCustom', name, params || {});
     }
   };
+  // Delen van de site (agenda, boekpagina) zijn overgenomen van link2leads.nl en
+  // roepen l2lTrack aan. Zonder deze regel gingen die metingen verloren.
+  window.l2lTrack = window.l2tTrack;
 
   // ---- Bron vastleggen ----
   // We bewaren de eerste externe bron (verwijzende site of utm-tags) plus de

@@ -1,6 +1,6 @@
 # Link2Talent, volledige tekst van de homepage, de cases en alle kennispagina's
 
-Laatst bijgewerkt: 16 december 2026. Samenvatting en bedrijfsgegevens: https://www.link2talent.nl/llms.txt
+Laatst bijgewerkt: 20 december 2026. Samenvatting en bedrijfsgegevens: https://www.link2talent.nl/llms.txt
 
 
 ==============================================================================
@@ -660,7 +660,7 @@ Bron: https://www.link2talent.nl/kennis/appointment-setting-uitbesteden
 
 Wie afspraken wil laten zetten heeft vier routes. Ze verschillen vooral in wie de beller kiest, wie aanstuurt en wat je betaalt als het niet loopt.
 
-Bijgewerkt 25 september 2026·Demi Stekelenburg·Leestijd 8 minuten
+Bijgewerkt 20 december 2026·Demi Stekelenburg·Leestijd 8 minuten
 
 Kort antwoord: een callbureau is het snelst als je geen tijd hebt om aan te sturen en het script niet uitmaakt. Een freelancer is het goedkoopst als je zelf kunt zoeken en selecteren. Een recruitmentbureau past als je iemand in dienst wilt. Een platform zit ertussenin: jij kiest en stuurt aan, het platform regelt de rest.
 
@@ -673,6 +673,10 @@ Wie stuurt aan	Het bureau, met een script	Jij	Jij, als werkgever	Jij, als bij ee
 Kosten	Opstartfee plus minimumafname	Uurtarief, zelf onderhandeld	Fee als percentage van het jaarsalaris, plus salaris	Uurtarief vanaf 30 euro all-in
 Als het niet klikt	Contract uitzitten of afkopen	Opnieuw zoeken	Proeftijd of ontslagtraject	Wisselen van setter
 Contract en betaling	Via het bureau	Zelf regelen	Arbeidscontract en salarisadministratie	Via het platform
+
+## Wat kost appointment setting uitbesteden?
+
+Bij Link2Talent vanaf 30 euro per uur all-in. Uit onze plaatsingen: een afspraak per uur op toegankelijke campagnes en een per twee uur op moeilijkere. Dat komt neer op 30 tot 60 euro per afspraak. Callbureaus rekenen meestal een opstartfee en een minimumafname.
 
 ## Wanneer een callbureau past
 
@@ -797,6 +801,7 @@ Ja, als je die uitkeert. Neem ze op in de post salaris en reken met een realisti
 
 ## Ook interessant
 
+- SDR uitbestedenWerkwijze en kosten per maand
 - Wanneer is een remote setter inhuren logisch?Wanneer prospecting, opvolging of kwalificatie de bottleneck is
 - Remote setter vs. SDR in dienstContractvorm, aansturing, flexibiliteit en risicoverdeling
 - Cases met cijfers bij Link2LeadsInvestering, looptijd en afspraken van campagnes die we zelf draaiden
@@ -1031,6 +1036,7 @@ Dat kan fulltime of parttime. Wat dat kost staat in wat een setter kost.
 
 ## Ook interessant
 
+- SDR uitbestedenWerkwijze en kosten per maand
 - Salescapaciteit uitbestedenWelk deel van het commerciele werk zich leent voor uitbesteden
 - Setter vs. closerWie de afspraak maakt en wie het gesprek voert
 - Cases met cijfers bij Link2LeadsInvestering, looptijd en afspraken van campagnes die we zelf draaiden
@@ -1128,15 +1134,113 @@ Liever eerst even mailen? Dat kan ook: info@link2talent.nl
 
 
 ==============================================================================
-# Setter vs. closer: wie doet wat?
+# SDR uitbesteden: wat het kost en wanneer het loont
+Bron: https://www.link2talent.nl/kennis/sdr-uitbesteden
+==============================================================================
+
+Een SDR zorgt dat er elke week nieuwe gesprekken in de agenda komen. Je kunt er een aannemen, of het werk uitbesteden aan iemand die binnen twee weken meedraait in je team.
+
+Bijgewerkt 20 december 2026·Demi Stekelenburg·Leestijd 6 minuten
+
+Kort antwoord: een SDR uitbesteden kost bij Link2Talent vanaf 30 euro per uur all-in. Voor 20 uur per week is dat vanaf ongeveer 2.600 euro per maand, zonder werving, opstartkosten of dienstverband.
+
+## Wat een uitbestede SDR voor je doet
+
+SDR staat voor sales development representative. Het is de persoon aan het begin van je verkoop: hij benadert bedrijven die je nog niet kent en zorgt dat er een afspraak komt met iemand die mag beslissen.
+
+- Koud bellen naar bedrijven binnen je doelgroep
+- Leads en reacties opvolgen die nu blijven liggen
+- Nagaan of er behoefte is en of je de juiste persoon spreekt
+- Afspraken inplannen en de dag ervoor bevestigen
+- Vastleggen wat er gezegd is, zodat jij voorbereid het gesprek ingaat
+
+Het verkoopgesprek voer je zelf. Wil je dat ook overdragen, dan heb je een closer nodig. Het verschil lees je in wat is een setter en wat is een closer.
+
+## Wat kost een SDR uitbesteden?
+
+Je betaalt per gewerkt uur, vanaf 30 euro all-in. Selectie, contract, betaling en rapportage zitten in dat tarief.
+
+Inzet	Uren per maand	Kosten per maand
+10 uur per week	ongeveer 43 uur	vanaf € 1.300
+20 uur per week	ongeveer 87 uur	vanaf € 2.600
+40 uur per week	ongeveer 173 uur	vanaf € 5.200
+
+Berekend met 30 euro per uur en 4,33 weken per maand, exclusief btw en afgerond. Uit onze plaatsingen: een afspraak per uur op toegankelijke campagnes, een per twee uur op moeilijkere. Een afspraak kost dan 30 tot 60 euro.
+
+## Uitbesteden of zelf aannemen?
+
+Per uur is een SDR in dienst goedkoper zodra hij goed draait. Daar staat werving tegenover, plus inwerktijd, werkgeverslasten en iemand die dagelijks aanstuurt. En de kans dat de eerste kandidaat het niet wordt.
+
+Uitbesteden past als je snel wilt beginnen, het volume nog onzeker is of je een nieuwe markt test. Je stopt of schaalt per maand.
+
+Zelf aannemen past als je zeker weet dat er ook over een jaar een fulltime rol te vullen is en je een salesmanager hebt die elke dag kan sturen. Dan blijft de kennis in huis.
+
+Reken je eigen situatie door met het schema voor de kosten van een interne SDR.
+
+## Zo werkt het bij Link2Talent
+
+In een matchgesprek van 30 minuten bepalen we wie je zoekt en hoeveel uren daarbij passen. Wij dragen een setter voor, jij keurt hem goed. Binnen 14 dagen is hij actief. Jij stuurt hem inhoudelijk aan zoals een eigen collega, wij regelen contract, betaling en rapportage. Klikt het niet, dan wisselen we.
+
+Heb je nog geen lijst om te bellen? Dan kan Link2Leads e-mailcampagnes naar je doelgroep draaien. Je setter volgt de positieve reacties op.
+
+## Dit heb je klaar voordat je begint
+
+- Een omschrijving van je beste klant: branche, omvang en wie er beslist
+- Een zin waarin staat wanneer een afspraak geldig is
+- Iemand die in de eerste weken dagelijks bereikbaar is voor vragen
+- Een agenda waarin de SDR direct kan plannen
+
+## Veelgestelde vragen
+
+Wat is het verschil tussen een SDR en een setter?
+
+In de praktijk doen ze hetzelfde werk: nieuwe bedrijven benaderen, kwalificeren en afspraken inplannen. SDR is de functienaam in vaste salesteams, setter hoor je vaker bij inhuur.
+
+Hoe snel kan een uitbestede SDR beginnen?
+
+Bij Link2Talent is een setter binnen 14 dagen actief. Reken daarna op een paar weken waarin hij je aanbod en je markt leert kennen.
+
+Kan ik een uitbestede SDR parttime inzetten?
+
+Ja. Je betaalt de uren die hij werkt en schaalt per maand op of af. Tien uur per week is een gangbare start.
+
+## Ook interessant
+
+- Remote setter vs. SDR in dienstOp zes punten naast elkaar
+- Appointment setting uitbestedenBureau, freelancer, recruitment of platform
+
+## Wil je dit op je eigen situatie toepassen?
+
+Gebruik een matchgesprek om de bottleneck en benodigde capaciteit naast elkaar te leggen.
+
+Plan je gratis matchgesprek →Stel eerst je vraag
+
+Liever eerst even mailen? Dat kan ook: info@link2talent.nl
+
+
+==============================================================================
+# Wat is een setter, en wat is een closer?
 Bron: https://www.link2talent.nl/kennis/setter-vs-closer
 ==============================================================================
 
 Een setter maakt de afspraak, een closer voert het gesprek. Het klinkt simpel, en toch loopt het bij de meeste bedrijven precies op de overdracht tussen die twee vast.
 
-Bijgewerkt 8 september 2026·Demi Stekelenburg·Leestijd 6 minuten
+Bijgewerkt 20 december 2026·Demi Stekelenburg·Leestijd 6 minuten
 
-Kort antwoord: splits de rollen zodra het maken van afspraken en het voeren van gesprekken om elkaars tijd beginnen te vechten. Onder dat punt is splitsen alleen maar meer overdracht.
+Kort antwoord: een setter benadert potentiële klanten en zet de verkoopafspraak in de agenda. Een closer voert dat verkoopgesprek en begeleidt het naar een handtekening.
+
+Setter is kort voor appointment setter: letterlijk iemand die afspraken zet. In grotere salesteams heet dezelfde rol vaak SDR, sales development representative. De closer heet daar accountmanager of account executive.
+
+## Het verschil in een tabel
+
+	Setter	Closer
+Begint bij	Een lijst met bedrijven, of leads die al reageerden	Een afspraak die in de agenda staat
+Doet vooral	Bellen, mailen, opvolgen en kwalificeren	Behoefte uitvragen, aanbod maken en onderhandelen
+Klaar als	De juiste persoon een afspraak heeft	Er een ja of een duidelijke nee ligt
+Stuur je op	Gesprekken, afspraken en opkomst	Voorstellen en gesloten deals
+Nodig zodra	Niemand toekomt aan nieuwe bedrijven benaderen	De agenda vol zit en gesprekken blijven liggen
+
+Wanneer splits je ze? Zodra het maken van afspraken en het voeren van gesprekken om elkaars tijd beginnen te vechten. Onder dat punt is splitsen alleen maar meer overdracht.
 
 ## Wat een setter doet
 
@@ -1179,6 +1283,18 @@ Het omslagpunt ligt ruwweg daar waar het maken van afspraken structureel wegvalt
 De meeste vraag die bij ons binnenkomt is een setter, omdat het maken van afspraken het eerste is wat wegvalt zodra een bedrijf het druk krijgt. Closers plaatsen we ook, meestal bij bedrijven die al een setter hebben draaien en merken dat het gesprek zelf de bottleneck wordt. Wat dat kost staat in wat een setter kost.
 
 ## Veelgestelde vragen
+
+Wat doet een setter precies?
+
+Een setter benadert bedrijven die bij je doelgroep passen, per telefoon, mail of bericht. Hij vindt de juiste persoon, checkt of er een behoefte is en plant de afspraak in. Het verkoopgesprek zelf hoort bij de closer of bij jou.
+
+Wat betekent setter in sales?
+
+Setter is de verkorte vorm van appointment setter, iemand die verkoopafspraken regelt. De term komt uit Amerikaanse salesteams, waar setten en closen al langer aparte rollen zijn.
+
+Wat kost een setter?
+
+Bij Link2Talent betaal je vanaf 30 euro per uur all-in, zonder opstartkosten of vast maandbedrag.
 
 Kan dezelfde setter later ook closen?
 

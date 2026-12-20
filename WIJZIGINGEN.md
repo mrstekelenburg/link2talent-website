@@ -1,3 +1,13 @@
+**20 december 2026: vindbaarheid in Google en AI, en meten waar bezoekers afhaken**
+- Nieuwe pagina `/kennis/sdr-uitbesteden`, met kosten per maand. In de kennisbank, footer, sitemap en llms.txt.
+- `/kennis/setter-vs-closer` heet nu "Wat is een setter en wat is een closer?", met uitleg van de begrippen, een tabel en drie vragen. Adres is gelijk gebleven.
+- `/kennis/appointment-setting-uitbesteden`: kosten per afspraak toegevoegd.
+- llms.txt zei dat wij de setter aansturen. Dat doet de klant; gecorrigeerd.
+- Anonieme teller (`api/teller.js` en `assets/tracking.js`, opslag in Supabase `site_teller`, code `l2t`). Genoemd in de privacyverklaring.
+- Kliks in de agenda en geboekte gesprekken werden nergens gemeten. Nu wel, ook in Google Analytics (`booking_confirmed`).
+- Robots-regel op alle kennis- en casepagina's, zodat Google en AI langere stukken mogen tonen. Pagina's die niet meer bestaan vallen vanzelf uit de sitemap.
+- Engels in de i18n-data.
+
 **16 december 2026: 4,8 op basis van 20+ reviews**
 - Overal "4,8 op basis van 20+ reviews" (17 op Google plus 5 WhatsApp- en mailreacties, samen 22, gemiddeld 4,8). Structured data op 22.
 - Engels in de i18n-data. Zelfde op de andere sites.
