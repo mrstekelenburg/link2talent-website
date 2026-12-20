@@ -1,5 +1,278 @@
 /* Link2Talent i18n data — NL is de brontaal. Sleutels = exacte Nederlandse tekst. */
 window.L2T_I18N_DATA = {
+"Cookieloze bezoekersstatistieken en een anonieme teller van kliks op weg naar een matchgesprek, die geen persoon herkennen": {
+"en": "Cookieless visitor statistics and an anonymous counter of clicks on the way to a match call, neither of which identifies a person"
+},
+"Wat is een setter en wat is een closer?": {
+"en": "What is a setter and what is a closer?"
+},
+"Een setter maakt de verkoopafspraak, een closer voert het gesprek en sluit de deal. Betekenis, taken, verschil en kosten op een rij.": {
+"en": "A setter books the sales meeting, a closer runs the call and closes the deal. Meaning, tasks, differences and costs side by side."
+},
+"Wat is een setter en wat is een closer? | Link2Talent": {
+"en": "What is a setter and what is a closer? | Link2Talent"
+},
+"20 december 2026": {
+"en": "20 December 2026"
+},
+"Wat is een setter,": {
+"en": "What is a setter,"
+},
+"en wat is een closer?": {
+"en": "and what is a closer?"
+},
+"Kort antwoord: een setter benadert potentiële klanten en zet de verkoopafspraak in de agenda. Een closer voert dat verkoopgesprek en begeleidt het naar een handtekening.": {
+"en": "Short answer: a setter approaches potential customers and puts the sales meeting in the calendar. A closer runs that sales meeting and takes it through to a signature."
+},
+"Setter is kort voor appointment setter: letterlijk iemand die afspraken zet. In grotere salesteams heet dezelfde rol vaak SDR, sales development representative. De closer heet daar accountmanager of account executive.": {
+"en": "Setter is short for appointment setter: literally someone who sets appointments. In larger sales teams the same role is often called an SDR, sales development representative. The closer is called an account manager or account executive there."
+},
+"Het verschil in een tabel": {
+"en": "The difference in one table"
+},
+"Begint bij": {
+"en": "Starts with"
+},
+"Een lijst met bedrijven, of leads die al reageerden": {
+"en": "A list of companies, or leads that already replied"
+},
+"Een afspraak die in de agenda staat": {
+"en": "A meeting that is in the calendar"
+},
+"Doet vooral": {
+"en": "Mainly does"
+},
+"Bellen, mailen, opvolgen en kwalificeren": {
+"en": "Calling, emailing, following up and qualifying"
+},
+"Behoefte uitvragen, aanbod maken en onderhandelen": {
+"en": "Uncovering needs, making the offer and negotiating"
+},
+"Klaar als": {
+"en": "Done when"
+},
+"De juiste persoon een afspraak heeft": {
+"en": "The right person has a meeting"
+},
+"Er een ja of een duidelijke nee ligt": {
+"en": "There is a yes or a clear no"
+},
+"Stuur je op": {
+"en": "You manage on"
+},
+"Gesprekken, afspraken en opkomst": {
+"en": "Conversations, meetings and show rate"
+},
+"Voorstellen en gesloten deals": {
+"en": "Proposals and closed deals"
+},
+"Nodig zodra": {
+"en": "Needed once"
+},
+"Niemand toekomt aan nieuwe bedrijven benaderen": {
+"en": "Nobody gets round to approaching new companies"
+},
+"De agenda vol zit en gesprekken blijven liggen": {
+"en": "The calendar is full and conversations get left behind"
+},
+"Wanneer splits je ze? Zodra het maken van afspraken en het voeren van gesprekken om elkaars tijd beginnen te vechten. Onder dat punt is splitsen alleen maar meer overdracht.": {
+"en": "When do you split them? As soon as booking meetings and running conversations start competing for the same time. Below that point, splitting only adds handover."
+},
+"Een setter benadert bedrijven die bij je doelgroep passen, per telefoon, mail of bericht. Hij vindt de juiste persoon, checkt of er een behoefte is en plant de afspraak in. Het verkoopgesprek zelf hoort bij de closer of bij jou.": {
+"en": "A setter approaches companies that fit your target group, by phone, email or message. They find the right person, check whether there is a need and book the meeting. The sales conversation itself belongs to the closer or to you."
+},
+"Wat betekent setter in sales?": {
+"en": "What does setter mean in sales?"
+},
+"Setter is de verkorte vorm van appointment setter, iemand die verkoopafspraken regelt. De term komt uit Amerikaanse salesteams, waar setten en closen al langer aparte rollen zijn.": {
+"en": "Setter is the short form of appointment setter, someone who arranges sales meetings. The term comes from American sales teams, where setting and closing have been separate roles for longer."
+},
+"Wat kost een setter?": {
+"en": "What does a setter cost?"
+},
+"Bij Link2Talent betaal je vanaf 30 euro per uur all-in, zonder opstartkosten of vast maandbedrag.": {
+"en": "At Link2Talent you pay from 30 euros per hour all-in, with no start-up costs or fixed monthly fee."
+},
+"SDR uitbesteden: kosten, werkwijze en wanneer het loont": {
+"en": "Outsourcing your SDR: costs, how it works and when it pays off"
+},
+"SDR uitbesteden: kosten, werkwijze en wanneer het loont | Link2Talent": {
+"en": "Outsourcing your SDR: costs, how it works and when it pays off | Link2Talent"
+},
+"Een SDR uitbesteden kan vanaf 30 euro per uur, zonder iemand in dienst te nemen. Wat de SDR doet, wat het per maand kost en wanneer zelf aannemen slimmer is.": {
+"en": "You can outsource an SDR from 30 euros per hour, without hiring anyone. What the SDR does, what it costs per month and when hiring your own makes more sense."
+},
+"Wat is het verschil tussen een SDR en een setter?": {
+"en": "What is the difference between an SDR and a setter?"
+},
+"In de praktijk doen ze hetzelfde werk: nieuwe bedrijven benaderen, kwalificeren en afspraken inplannen. SDR is de functienaam in vaste salesteams, setter hoor je vaker bij inhuur.": {
+"en": "In practice they do the same work: approaching new companies, qualifying them and booking meetings. SDR is the job title in permanent sales teams, setter is used more often for hired capacity."
+},
+"Hoe snel kan een uitbestede SDR beginnen?": {
+"en": "How quickly can an outsourced SDR start?"
+},
+"Bij Link2Talent is een setter binnen 14 dagen actief. Reken daarna op een paar weken waarin hij je aanbod en je markt leert kennen.": {
+"en": "At Link2Talent a setter is active within 14 days. After that, allow a few weeks in which they get to know your offer and your market."
+},
+"Kan ik een uitbestede SDR parttime inzetten?": {
+"en": "Can I use an outsourced SDR part-time?"
+},
+"Ja. Je betaalt de uren die hij werkt en schaalt per maand op of af. Tien uur per week is een gangbare start.": {
+"en": "Yes. You pay for the hours they work and scale up or down every month. Ten hours a week is a sensible start."
+},
+"SDR uitbesteden:": {
+"en": "Outsourcing your SDR:"
+},
+"wat het kost en wanneer het loont": {
+"en": "what it costs and when it pays off"
+},
+"Een SDR zorgt dat er elke week nieuwe gesprekken in de agenda komen. Je kunt er een aannemen, of het werk uitbesteden aan iemand die binnen twee weken meedraait in je team.": {
+"en": "An SDR makes sure new conversations land in the calendar every week. You can hire one, or outsource the work to someone who is up and running in your team within two weeks."
+},
+"Kort antwoord: een SDR uitbesteden kost bij Link2Talent vanaf 30 euro per uur all-in. Voor 20 uur per week is dat vanaf ongeveer 2.600 euro per maand, zonder werving, opstartkosten of dienstverband.": {
+"en": "Short answer: outsourcing an SDR costs from 30 euros per hour all-in at Link2Talent. For 20 hours a week that is from about 2,600 euros per month, with no recruitment, start-up costs or employment contract."
+},
+"Wat een uitbestede SDR voor je doet": {
+"en": "What an outsourced SDR does for you"
+},
+"SDR staat voor sales development representative. Het is de persoon aan het begin van je verkoop: hij benadert bedrijven die je nog niet kent en zorgt dat er een afspraak komt met iemand die mag beslissen.": {
+"en": "SDR stands for sales development representative. It is the person at the start of your sales process: they approach companies you do not know yet and make sure there is a meeting with someone who can decide."
+},
+"Koud bellen naar bedrijven binnen je doelgroep": {
+"en": "Cold calling companies in your target group"
+},
+"Leads en reacties opvolgen die nu blijven liggen": {
+"en": "Following up leads and replies that are currently left waiting"
+},
+"Nagaan of er behoefte is en of je de juiste persoon spreekt": {
+"en": "Checking whether there is a need and whether you have the right person"
+},
+"Afspraken inplannen en de dag ervoor bevestigen": {
+"en": "Booking meetings and confirming them the day before"
+},
+"Vastleggen wat er gezegd is, zodat jij voorbereid het gesprek ingaat": {
+"en": "Recording what was said, so you go into the conversation prepared"
+},
+"Het verkoopgesprek voer je zelf. Wil je dat ook overdragen, dan heb je een closer nodig. Het verschil lees je in": {
+"en": "You run the sales conversation yourself. If you want to hand that over as well, you need a closer. You can read about the difference in"
+},
+"wat is een setter en wat is een closer": {
+"en": "what is a setter and what is a closer"
+},
+"Wat kost een SDR uitbesteden?": {
+"en": "What does outsourcing an SDR cost?"
+},
+"Je betaalt per gewerkt uur, vanaf 30 euro all-in. Selectie, contract, betaling en rapportage zitten in dat tarief.": {
+"en": "You pay per hour worked, from 30 euros all-in. Selection, contract, payment and reporting are included in that rate."
+},
+"Uren per maand": {
+"en": "Hours per month"
+},
+"Kosten per maand": {
+"en": "Cost per month"
+},
+"10 uur per week": {
+"en": "10 hours a week"
+},
+"ongeveer 43 uur": {
+"en": "about 43 hours"
+},
+"vanaf € 1.300": {
+"en": "from € 1,300"
+},
+"20 uur per week": {
+"en": "20 hours a week"
+},
+"ongeveer 87 uur": {
+"en": "about 87 hours"
+},
+"vanaf € 2.600": {
+"en": "from € 2,600"
+},
+"40 uur per week": {
+"en": "40 hours a week"
+},
+"ongeveer 173 uur": {
+"en": "about 173 hours"
+},
+"vanaf € 5.200": {
+"en": "from € 5,200"
+},
+"Berekend met 30 euro per uur en 4,33 weken per maand, exclusief btw en afgerond. Uit onze plaatsingen: een afspraak per uur op toegankelijke campagnes, een per twee uur op moeilijkere. Een afspraak kost dan 30 tot 60 euro.": {
+"en": "Calculated at 30 euros per hour and 4.33 weeks per month, excluding VAT and rounded. From our placements: one meeting per hour on accessible campaigns, one per two hours on harder ones. A meeting then costs 30 to 60 euros."
+},
+"Uitbesteden of zelf aannemen?": {
+"en": "Outsource or hire?"
+},
+"Per uur is een SDR in dienst goedkoper zodra hij goed draait. Daar staat werving tegenover, plus inwerktijd, werkgeverslasten en iemand die dagelijks aanstuurt. En de kans dat de eerste kandidaat het niet wordt.": {
+"en": "Per hour, an employed SDR is cheaper once they perform well. Against that stand recruitment, ramp-up time, employer costs and someone who manages them daily. And the chance that the first candidate does not work out."
+},
+"Uitbesteden past als": {
+"en": "Outsourcing fits if"
+},
+"je snel wilt beginnen, het volume nog onzeker is of je een nieuwe markt test. Je stopt of schaalt per maand.": {
+"en": "you want to start quickly, the volume is still uncertain or you are testing a new market. You stop or scale per month."
+},
+"Zelf aannemen past als": {
+"en": "Hiring fits if"
+},
+"je zeker weet dat er ook over een jaar een fulltime rol te vullen is en je een salesmanager hebt die elke dag kan sturen. Dan blijft de kennis in huis.": {
+"en": "you are sure there will still be a full-time role to fill in a year and you have a sales manager who can steer every day. Then the knowledge stays in-house."
+},
+"Reken je eigen situatie door met": {
+"en": "Work out your own situation with"
+},
+"het schema voor de kosten van een interne SDR": {
+"en": "the worksheet for the cost of an in-house SDR"
+},
+"Zo werkt het bij Link2Talent": {
+"en": "How it works at Link2Talent"
+},
+"In een matchgesprek van 30 minuten bepalen we wie je zoekt en hoeveel uren daarbij passen. Wij dragen een setter voor, jij keurt hem goed. Binnen 14 dagen is hij actief. Jij stuurt hem inhoudelijk aan zoals een eigen collega, wij regelen contract, betaling en rapportage. Klikt het niet, dan wisselen we.": {
+"en": "In a 30-minute match call we determine who you are looking for and how many hours fit. We propose a setter, you approve them. They are active within 14 days. You manage them on content like one of your own colleagues, we arrange contract, payment and reporting. If it does not click, we switch."
+},
+"Heb je nog geen lijst om te bellen? Dan kan": {
+"en": "No list to call yet? Then"
+},
+"e-mailcampagnes naar je doelgroep draaien. Je setter volgt de positieve reacties op.": {
+"en": "can run email campaigns to your target group. Your setter follows up the positive replies."
+},
+"Dit heb je klaar voordat je begint": {
+"en": "Have this ready before you start"
+},
+"Een omschrijving van je beste klant: branche, omvang en wie er beslist": {
+"en": "A description of your best customer: industry, size and who decides"
+},
+"Een zin waarin staat wanneer een afspraak geldig is": {
+"en": "One sentence that says when a meeting counts"
+},
+"Iemand die in de eerste weken dagelijks bereikbaar is voor vragen": {
+"en": "Someone who is available for questions every day in the first weeks"
+},
+"Een agenda waarin de SDR direct kan plannen": {
+"en": "A calendar the SDR can book into directly"
+},
+"Op zes punten naast elkaar": {
+"en": "Side by side on six points"
+},
+"Bureau, freelancer, recruitment of platform": {
+"en": "Agency, freelancer, recruitment or platform"
+},
+"Wat kost appointment setting uitbesteden?": {
+"en": "What does outsourcing appointment setting cost?"
+},
+"Bij Link2Talent vanaf 30 euro per uur all-in. Uit onze plaatsingen: een afspraak per uur op toegankelijke campagnes en een per twee uur op moeilijkere. Dat komt neer op 30 tot 60 euro per afspraak. Callbureaus rekenen meestal een opstartfee en een minimumafname.": {
+"en": "At Link2Talent from 30 euros per hour all-in. From our placements: one meeting per hour on accessible campaigns and one per two hours on harder ones. That works out at 30 to 60 euros per meeting. Call agencies usually charge a start-up fee and a minimum purchase."
+},
+"Wat een uitbestede SDR doet, wat het per maand kost en wanneer zelf aannemen slimmer is.": {
+"en": "What an outsourced SDR does, what it costs per month and when hiring your own makes more sense."
+},
+"SDR uitbesteden": {
+"en": "Outsource an SDR"
+},
+"Werkwijze en kosten per maand": {
+"en": "How it works and the cost per month"
+},
 "20+ reviews": {
 "en": "20+ reviews"
 },

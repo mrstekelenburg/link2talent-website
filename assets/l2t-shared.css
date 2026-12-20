@@ -86,7 +86,8 @@ a.l2f-sis:hover > svg{color:#5B8FF5;transform:translate(2px,-2px);}
   .l2f-group{grid-template-columns:1fr;padding:18px;}
   .l2f-bottom{flex-direction:column;align-items:flex-start;}
   .l2f-legal .l2f-dot{display:none;}
-  .l2f-legal .l2f-i{display:block;}
+  .l2f-legal .l2f-i{display:block;white-space:normal;}
+  .l2f-bottom > *{min-width:0;max-width:100%;}
   .l2f-legal .l2f-i + .l2f-i{margin-top:4px;}
 }
 
