@@ -223,10 +223,11 @@
       '<path d="M32 6 L50 30 L40 30 L54 50 L10 50 L24 30 L14 30 Z" fill="#2F7D4F"/>' +
       '<path d="M32 2 l2.4 5 5.4 .6 -4 3.6 1.2 5.3 -5 -2.8 -5 2.8 1.2 -5.3 -4 -3.6 5.4 -.6 z" fill="#FFD166"/>' +
       '<circle cx="26" cy="26" r="2.4" fill="#FF5A5A"/><circle cx="38" cy="36" r="2.4" fill="#5B8FF5"/><circle cx="22" cy="44" r="2.4" fill="#FFD166"/><circle cx="42" cy="46" r="2.4" fill="#F472B6"/></svg>',
-    oliebol: '<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="52" rx="24" ry="5" fill="#F0EFED" opacity=".9"/>' +
-      '<circle cx="32" cy="36" r="17" fill="#B9773A"/><circle cx="26" cy="30" r="4" fill="#3A2416"/><circle cx="38" cy="38" r="3.2" fill="#3A2416"/>' +
-      '<circle cx="34" cy="27" r="2.6" fill="#3A2416"/><path d="M18 30 q8 -10 26 -6 q-6 -4 -14 -2 q-8 2 -12 8 z" fill="#fff" opacity=".9"/>' +
-      '<circle cx="24" cy="23" r="1.5" fill="#fff"/><circle cx="40" cy="21" r="1.3" fill="#fff"/></svg>',
+    vuurpijl: '<svg viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(24 32 34)"><path d="M32 38 L32 61" stroke="#C9A27A" stroke-width="2.4" stroke-linecap="round"/>' +
+      '<rect x="25" y="19" width="14" height="24" rx="2" fill="#2F6FED"/><path d="M25 27 L39 21 V26 L25 32 Z M25 37 L39 31 V36 L25 42 Z" fill="#FFD166"/>' +
+      '<path d="M22.5 20 L32 5 L41.5 20 Z" fill="#F472B6"/></g>' +
+      '<g stroke-width="2" stroke-linecap="round"><path d="M12 10 V5 M12 18 V23 M8 14 H3 M16 14 H21" stroke="#FFD166"/><path d="M9.2 11.2 L6 8 M14.8 16.8 L18 20 M14.8 11.2 L18 8 M9.2 16.8 L6 20" stroke="#5B8FF5"/></g>' +
+      '<g fill="#fff"><circle cx="55" cy="40" r="1.5"/><circle cx="50" cy="48" r="1.2"/><circle cx="7" cy="32" r="1.3"/></g></svg>',
     haas: '<svg viewBox="0 0 58 70" aria-hidden="true"><ellipse cx="34" cy="10" rx="5" ry="14" fill="#E9E4DC"/><ellipse cx="46" cy="12" rx="5" ry="13" fill="#E9E4DC" transform="rotate(14 46 12)"/>' +
       '<ellipse cx="34" cy="10" rx="2.2" ry="9" fill="#F9A8D4"/><ellipse cx="38" cy="38" rx="18" ry="16" fill="#F0EFED"/>' +
       '<circle cx="44" cy="35" r="2.4" fill="#1A1C22"/><ellipse cx="54" cy="42" rx="2.4" ry="2" fill="#F472B6"/><path d="M54 45 q-3 4 -6 2" stroke="#1A1C22" stroke-width="1" fill="none"/>' +
@@ -251,7 +252,7 @@
         vallen('sneeuw');
         break;
       case 'oudnieuw':
-        hoek(SVG.oliebol, true);
+        hoek(SVG.vuurpijl, true);
         vuurwerk();
         break;
       case 'pasen':
