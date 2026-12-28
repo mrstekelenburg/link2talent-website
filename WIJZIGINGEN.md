@@ -1,3 +1,6 @@
+**28 december 2026: snellere pagina's**
+- Lettertypes staan in `assets/fonts/` in plaats van bij Google, oprichtersfoto, gezichtjes en filmbeeld verkleind (webp), homepage verspringt niet meer. Uiterlijk gelijk, geen tekstwijzigingen.
+
 **20 december 2026: vindbaarheid in Google en AI, en meten waar bezoekers afhaken**
 - Nieuwe pagina `/kennis/sdr-uitbesteden`, met kosten per maand. In de kennisbank, footer, sitemap en llms.txt.
 - `/kennis/setter-vs-closer` heet nu "Wat is een setter en wat is een closer?", met uitleg van de begrippen, een tabel en drie vragen. Adres is gelijk gebleven.
