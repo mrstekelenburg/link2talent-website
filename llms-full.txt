@@ -1,6 +1,6 @@
 # Link2Talent, volledige tekst van de homepage, de cases en alle kennispagina's
 
-Laatst bijgewerkt: 20 december 2026. Samenvatting en bedrijfsgegevens: https://www.link2talent.nl/llms.txt
+Laatst bijgewerkt: 29 december 2026. Samenvatting en bedrijfsgegevens: https://www.link2talent.nl/llms.txt
 
 
 ==============================================================================
@@ -773,6 +773,8 @@ Deze pagina is geen pleidooi tegen een eigen SDR. Zodra de rol structureel gevul
 
 De vraag is of je die zekerheid nu al hebt. Heb je hem niet, dan betaal je met een hoger uurtarief voor de mogelijkheid om over drie maanden te stoppen of te verdubbelen. De afweging staat naast elkaar in remote setter vs. SDR in dienst.
 
+De maandbedragen voor externe capaciteit vind je bij SDR uitbesteden.
+
 ## Reken het door voor je eigen situatie
 
 Op de omzetcalculator vul je je ordergrootte en je conversie in en zie je wat een setter aan extra omzet zou moeten opleveren om uit te komen. Zet die uitkomst naast het getal uit het schema hierboven en de beslissing wordt een rekensom in plaats van een gevoel.
@@ -1005,6 +1007,8 @@ Wij zeggen dat ook wanneer het zo ligt. Een setter inhuren om een structurele fu
 Inhuren wint zodra er onzekerheid in het spel is. Je weet niet of het volume er over zes maanden nog is. Je wilt een nieuwe markt of een nieuw segment testen zonder er meteen een dienstverband aan te hangen. Je hebt een piek in het seizoen en daarna een rustige periode. Of je hebt eerder een hire gehad die niet werkte en je wilt niet nog eens drie maanden kwijt zijn aan werving.
 
 In al die gevallen betaal je met een hoger uurtarief voor het recht om binnen twee weken te starten en binnen een maand te stoppen. Dat is geen inefficiëntie, dat is waar je voor betaalt.
+
+Wat dat per maand kost, staat in SDR uitbesteden.
 
 ## De tussenvorm die vaak over het hoofd wordt gezien
 
