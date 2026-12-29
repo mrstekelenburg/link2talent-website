@@ -5438,5 +5438,17 @@ window.L2T_I18N_DATA = {
 },
 "Wat zit er in het uurtarief?": {
 "en": "What is included in the hourly rate?"
+},
+"SDR uitbesteden: kosten en wanneer het loont | Link2Talent": {
+"en": "Outsourcing an SDR: costs and when it pays off | Link2Talent"
+},
+"Wat dat per maand kost, staat in": {
+"en": "What that costs per month is covered in"
+},
+"De maandbedragen voor externe capaciteit vind je bij": {
+"en": "You will find the monthly rates for external capacity under"
+},
+"Appointment setter Amsterdam": {
+"en": "Appointment setter Amsterdam"
 }
 };

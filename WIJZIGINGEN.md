@@ -1,3 +1,8 @@
+**29 december 2026: SEO op basis van Search Console**
+- `/appointment-setter-amsterdam` had nergens een link en staat nu in de footer.
+- Kortere titel voor `/kennis/sdr-uitbesteden`, met links in de tekst vanaf `/kennis/remote-setter-vs-sdr` en `/kennis/interne-sdr-kosten`.
+- Engels in `assets/i18n/l2t-i18n-data.js`, alle pagina's op `l2t-i18n.js?v=25`.
+
 **28 december 2026: snellere pagina's**
 - Lettertypes staan in `assets/fonts/` in plaats van bij Google, oprichtersfoto, gezichtjes en filmbeeld verkleind (webp), homepage verspringt niet meer. Uiterlijk gelijk, geen tekstwijzigingen.
 
