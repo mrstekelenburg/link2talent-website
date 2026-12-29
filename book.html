@@ -720,7 +720,7 @@ nav {
         <div class="meta-card-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B8FF5" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
         <div>
           <div class="meta-card-lbl">Beschikbaar</div>
-          <div class="meta-card-val">Ma t/m do 9:00–17:00, vr 9:00–13:00</div>
+          <div class="meta-card-val" id="uren">Ma t/m do 9:00–17:00, vr 9:00–13:00</div><script>/* Rio-rooster, vervalt vanzelf na 21-02-2027 */(function(n){var k=n.getFullYear()*10000+(n.getMonth()+1)*100+n.getDate();if(k>=20270201&&k<=20270221)document.getElementById("uren").textContent="13:00–17:00";})(new Date());</script>
         </div>
       </div>
       <div class="meta-card">
@@ -862,9 +862,10 @@ let vY = now.getFullYear(), vM = now.getMonth(), selD = null, selSlot = null;
 function getSlots(d) {
   const day = d.getDay();
   if (!day || day === 6) return [];
-  const endH = day === 5 ? 13 : 16.5;
+  const k=dateKeyOf(d), rio=k>='2027-02-02'&&k<='2027-02-21'; // Demi in Rio, zie api/slots.js
+  const endH=day===5&&!rio?13:16.5;
   const out = [];
-  for (let h = 9.5; h <= endH; h += .5) {
+  for(let h=rio?13:9.5; h <= endH; h += .5) {
     const hh = Math.floor(h), mm = h % 1 ? '30' : '00';
     out.push(`${String(hh).padStart(2,'0')}:${mm}`);
   }

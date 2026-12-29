@@ -3564,7 +3564,7 @@ setTimeout(fit,300);window.addEventListener('load',fit);})();</script>
   // Zelfde rooster en zelfde terugval als /book, voor als /api/slots niet antwoordt.
   function fallback(d){
     var w=d.getDay(); if(!w||w===6) return {slots:[],taken:[]};
-    var end=w===5?13:16.5, g=[]; for(var h=9.5;h<=end;h+=.5){g.push(pad(Math.floor(h))+':'+(h%1?'30':'00'));}
+    var rio=key(d)>='2027-02-02'&&key(d)<='2027-02-21', end=w===5&&!rio?13:16.5, g=[]; for(var h=rio?13:9.5;h<=end;h+=.5){g.push(pad(Math.floor(h))+':'+(h%1?'30':'00'));}
     var k=key(d), s=2166136261; for(var i=0;i<k.length;i++){s^=k.charCodeAt(i);s=Math.imul(s,16777619);} s=s>>>0;
     var rnd=function(){s^=s<<13;s>>>=0;s^=s>>17;s^=s<<5;s>>>=0;return s/4294967296;};
     var sc=g.map(function(t){return {t:t,r:rnd()};});

@@ -13,14 +13,18 @@ const TZ = 'Europe/Amsterdam';
 function pad(n) { return String(n).padStart(2, '0'); }
 
 /* Het standaardrooster (Nederlandse tijd), laatste starttijd inclusief:
-   ma t/m do 09:30-16:30, vr 09:30-13:00. */
+   ma t/m do 09:30-16:30, vr 09:30-13:00.
+   Uitzondering 02-02 t/m 21-02-2027 (Demi in Rio, 4 uur vroeger):
+   ma t/m vr 13:00-16:30. Vervalt vanzelf. Staat ook in book.html en index.html. */
 function baseSlots(dateKey) {
   const [y, m, d] = dateKey.split('-').map(Number);
   const day = new Date(Date.UTC(y, m - 1, d)).getUTCDay();
   if (day === 0 || day === 6) return [];
-  const endH = day === 5 ? 13 : 16.5;
+  const rio = dateKey >= '2027-02-02' && dateKey <= '2027-02-21';
+  const startH = rio ? 13 : 9.5;
+  const endH = day === 5 && !rio ? 13 : 16.5;
   const out = [];
-  for (let h = 9.5; h <= endH; h += 0.5) {
+  for (let h = startH; h <= endH; h += 0.5) {
     out.push(pad(Math.floor(h)) + ':' + (h % 1 ? '30' : '00'));
   }
   return out;
